@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -39,6 +39,16 @@ namespace Frontend.Model.Controllers
             }
             UserSL user = response.ReturnValue;
             return new UserModel(user);
+        }
+
+        public void Logout(string email)
+        {
+            var jsonResponse = us.Logout(email);
+            Response<string> response = JsonSerializer.Deserialize<Response<string>>(jsonResponse);
+            if (response.ErrorOccured)
+            {
+                throw new Exception(response.ErrorMessage);
+            }
         }
     }
 }

@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Runtime.CompilerServices;
@@ -52,8 +52,12 @@ namespace IntroSE.Kanban.Backend.BusinessLayer
             List<BoardDTO> boardDTOs = boardController.Select();
             foreach (BoardDTO boardDTO in boardDTOs)
             {
-                BoardBL boardBL = new BoardBL(boardDTO.BoardOwner, boardDTO.BoardName, boardDTO.BoardId, authFacade);
+                BoardBL boardBL = new BoardBL(boardDTO, authFacade);
                 BoardId.Add(boardBL.BoardId, boardBL);
+                if (boardBL.BoardId >= this.boardId) 
+                {
+                    this.boardId = boardBL.BoardId + 1;
+                }
                 List<string> members = boardUserController.SelectAllEmail(boardDTO.BoardId);
                 foreach (string member in members)
                 {
@@ -625,4 +629,5 @@ namespace IntroSE.Kanban.Backend.BusinessLayer
         }
     }
 }
+
 

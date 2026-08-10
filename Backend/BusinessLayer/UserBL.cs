@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -44,6 +44,7 @@ namespace IntroSE.Kanban.Backend.BusinessLayer
         {
             this.email = userDTO.Email;
             this.password = userDTO.Password;
+            this.userDTO = userDTO;
         }
         /// <summary>
         /// Validates the provided password and returns a success status if it matches the stored password.

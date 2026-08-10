@@ -23,6 +23,7 @@ namespace Backend.BusinessLayer
         [SetUp]
         public void Setup()
         {
+            new IntroSE.Kanban.Backend.ServiceLayer.ServiceFactory().DeleteData();
             _authFacade = new AuthenticationFacade();
 
             _authFacade.login(OwnerEmail);
@@ -507,3 +508,4 @@ namespace Backend.BusinessLayer
         }
     }
 }
+

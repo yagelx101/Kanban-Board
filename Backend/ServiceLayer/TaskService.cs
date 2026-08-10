@@ -7,7 +7,6 @@ using System.Text.Json;
 using System.Threading.Tasks;
 using IntroSE.Kanban.Backend.BusinessLayer;
 using Microsoft.VisualBasic;
-using static System.Data.Entity.Infrastructure.Design.Executor;
 
 namespace IntroSE.Kanban.Backend.ServiceLayer
 {

@@ -1,4 +1,4 @@
-﻿<Window x:Class="Frontend.View.UserBoards"
+<Window x:Class="Frontend.View.UserBoards"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
@@ -6,7 +6,9 @@
         xmlns:local="clr-namespace:Frontend"
         mc:Ignorable="d"
         Title="UserBoards" MinHeight="450" MinWidth="500">
-
+    <Window.Resources>
+        <local:NullToVisibilityConverter x:Key="NullToVis"/>
+    </Window.Resources>
     <Grid Margin="20">
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>
@@ -89,18 +91,18 @@
                     Padding="10,5"
                     Click="CreateBoard_Click"/>
 
-            <Button Content="Back"
+            <Button Content="Logout"
                     Width="100"
                     Margin="10,0"
                     Padding="10,5"
-                    Click="Back_Click"/>
+                    Click="Logout_Click"/>
 
             <Button x:Name="DeleteButton"
                     Content="Delete Board"
                     Width="120"
                     Margin="10,0"
                     Padding="10,5"
-                    Visibility="Collapsed"
+                    Visibility="{Binding SelectedBoard, Converter={StaticResource NullToVis}}"
                     Click="DeleteBoard_Click"/>
         </StackPanel>
     </Grid>

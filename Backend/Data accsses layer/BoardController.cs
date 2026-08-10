@@ -1,4 +1,4 @@
-﻿using IntroSE.Kanban.Backend.Data_accsses_layer.DTO;
+using IntroSE.Kanban.Backend.Data_accsses_layer.DTO;
 using log4net;
 using System;
 using System.Collections.Generic;
@@ -21,8 +21,8 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
         public BoardController()
 
         {
-            string path = Path.GetFullPath(Path.Combine(Directory.GetCurrentDirectory(), dbName));
-            this._connectionString = $"Data Source={path}; Version=3;";
+            string path = DbPathResolver.Resolve();
+            this._connectionString = $"Data Source={path}; Version=3;FailIfMissing=True;";
             this._tableName = MessageTableName;
         }
         /// <summary>
@@ -50,6 +50,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
                 catch (SQLiteException e)
                 {
                     log.Error("Error updating while select board in database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -86,6 +87,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
                 catch (SQLiteException e)
                 {
                     log.Error("Error deleting from database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -128,6 +130,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
                 catch (SQLiteException e)
                 {
                     log.Error("Error updating board in database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -167,6 +170,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
                 catch (SQLiteException e)
                 {
                     log.Error("Error updating board in database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -205,6 +209,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
                 catch (SQLiteException e)
                 {
                     log.Error("Error updating board in database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -233,3 +238,9 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
         }
     }
 }
+
+
+
+
+
+

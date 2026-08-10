@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yagel\\githubRepos\\kanban-2025-12\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{227C64BD-456B-46D1-9862-DAF52A570544}|BackendUnitTests\\BackendUnitTests.csproj|c:\\users\\yagel\\githubrepos\\kanban-2025-12\\backendunittests\\backendunittests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{227C64BD-456B-46D1-9862-DAF52A570544}|BackendUnitTests\\BackendUnitTests.csproj|solutionrelative:backendunittests\\backendunittests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BB9EA7E-EAAD-40B6-BA0A-CB27EC99039A}|Frontend\\Frontend.csproj|c:\\users\\yagel\\githubrepos\\kanban-2025-12\\frontend\\view\\mainwindow1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BB9EA7E-EAAD-40B6-BA0A-CB27EC99039A}|Frontend\\Frontend.csproj|solutionrelative:frontend\\view\\mainwindow1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BB9EA7E-EAAD-40B6-BA0A-CB27EC99039A}|Frontend\\Frontend.csproj|c:\\users\\yagel\\githubrepos\\kanban-2025-12\\frontend\\view\\mainwindow1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3BB9EA7E-EAAD-40B6-BA0A-CB27EC99039A}|Frontend\\Frontend.csproj|solutionrelative:frontend\\view\\mainwindow1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BB9EA7E-EAAD-40B6-BA0A-CB27EC99039A}|Frontend\\Frontend.csproj|c:\\users\\yagel\\githubrepos\\kanban-2025-12\\frontend\\model\\taskmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BB9EA7E-EAAD-40B6-BA0A-CB27EC99039A}|Frontend\\Frontend.csproj|solutionrelative:frontend\\model\\taskmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BB9EA7E-EAAD-40B6-BA0A-CB27EC99039A}|Frontend\\Frontend.csproj|c:\\users\\yagel\\githubrepos\\kanban-2025-12\\frontend\\model\\boardmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BB9EA7E-EAAD-40B6-BA0A-CB27EC99039A}|Frontend\\Frontend.csproj|solutionrelative:frontend\\model\\boardmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "mainWindow1.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\yagel\\githubRepos\\kanban-2025-12\\Frontend\\View\\mainWindow1.xaml.cs",
+              "RelativeDocumentMoniker": "Frontend\\View\\mainWindow1.xaml.cs",
+              "ToolTip": "C:\\Users\\yagel\\githubRepos\\kanban-2025-12\\Frontend\\View\\mainWindow1.xaml.cs",
+              "RelativeToolTip": "Frontend\\View\\mainWindow1.xaml.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T14:37:13.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "mainWindow1.xaml",
+              "DocumentMoniker": "C:\\Users\\yagel\\githubRepos\\kanban-2025-12\\Frontend\\View\\mainWindow1.xaml",
+              "RelativeDocumentMoniker": "Frontend\\View\\mainWindow1.xaml",
+              "ToolTip": "C:\\Users\\yagel\\githubRepos\\kanban-2025-12\\Frontend\\View\\mainWindow1.xaml",
+              "RelativeToolTip": "Frontend\\View\\mainWindow1.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-08-10T14:37:07.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BoardModel.cs",
+              "DocumentMoniker": "C:\\Users\\yagel\\githubRepos\\kanban-2025-12\\Frontend\\Model\\BoardModel.cs",
+              "RelativeDocumentMoniker": "Frontend\\Model\\BoardModel.cs",
+              "ToolTip": "C:\\Users\\yagel\\githubRepos\\kanban-2025-12\\Frontend\\Model\\BoardModel.cs",
+              "RelativeToolTip": "Frontend\\Model\\BoardModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T14:37:02.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TaskModel.cs",
+              "DocumentMoniker": "C:\\Users\\yagel\\githubRepos\\kanban-2025-12\\Frontend\\Model\\TaskModel.cs",
+              "RelativeDocumentMoniker": "Frontend\\Model\\TaskModel.cs",
+              "ToolTip": "C:\\Users\\yagel\\githubRepos\\kanban-2025-12\\Frontend\\Model\\TaskModel.cs",
+              "RelativeToolTip": "Frontend\\Model\\TaskModel.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T14:37:00.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BackendUnitTests",
+              "DocumentMoniker": "C:\\Users\\yagel\\githubRepos\\kanban-2025-12\\BackendUnitTests\\BackendUnitTests.csproj",
+              "RelativeDocumentMoniker": "BackendUnitTests\\BackendUnitTests.csproj",
+              "ToolTip": "C:\\Users\\yagel\\githubRepos\\kanban-2025-12\\BackendUnitTests\\BackendUnitTests.csproj",
+              "RelativeToolTip": "BackendUnitTests\\BackendUnitTests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-10T14:36:49.433Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

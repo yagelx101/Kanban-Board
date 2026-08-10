@@ -1,0 +1,1265 @@
+2026-08-10 18:40:07,622 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User testuser@example.com is trying to register.
+2026-08-10 18:40:07,642 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: testuser@example.com
+2026-08-10 18:40:07,753 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Inserted user testuser@example.com into the database.
+2026-08-10 18:40:07,754 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.UserDTO - User testuser@example.com saved successfully.
+2026-08-10 18:40:07,754 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - User testuser@example.com is trying to log in.
+2026-08-10 18:40:07,754 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User testuser@example.com registered successfully.
+2026-08-10 18:40:07,789 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:07,790 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Creating board with ID 1 for user testuser@example.com with name TestBoard
+2026-08-10 18:40:07,793 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.BoardController - Transferred ownership of board with ID 1 to new owner testuser@example.com in the database.
+2026-08-10 18:40:07,801 [1] ERROR IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Error inserting column into database: constraint failed
+UNIQUE constraint failed: Columns.boardId, Columns.ColumnName
+2026-08-10 18:40:07,802 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User testuser@example.com is trying to register.
+2026-08-10 18:40:07,803 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: testuser@example.com
+2026-08-10 18:40:07,804 [1] ERROR IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Error inserting user into database: constraint failed
+UNIQUE constraint failed: Users.email
+2026-08-10 18:40:07,805 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user testuser@example.com.
+2026-08-10 18:40:07,805 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:07,805 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:07,805 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard does not exist for user testuser@example.com
+2026-08-10 18:40:07,813 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user invalidemail.
+2026-08-10 18:40:07,813 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user invalidemail
+2026-08-10 18:40:07,813 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user invalidemail is logged in.
+2026-08-10 18:40:07,813 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email invalidemail does not exist
+2026-08-10 18:40:07,813 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board  for user testuser@example.com.
+2026-08-10 18:40:07,813 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board  for user testuser@example.com
+2026-08-10 18:40:07,813 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:07,813 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board  does not exist for user testuser@example.com
+2026-08-10 18:40:07,814 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user testuser@example.com.
+2026-08-10 18:40:07,814 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:07,814 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:07,814 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard does not exist for user testuser@example.com
+2026-08-10 18:40:07,814 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user testuser@example.com.
+2026-08-10 18:40:07,814 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:07,814 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:07,814 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard does not exist for user testuser@example.com
+2026-08-10 18:40:07,814 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user testuser@example.com.
+2026-08-10 18:40:07,814 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:07,814 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:07,814 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard does not exist for user testuser@example.com
+2026-08-10 18:40:07,815 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user testuser@example.com.
+2026-08-10 18:40:07,815 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:07,815 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:07,815 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard does not exist for user testuser@example.com
+2026-08-10 18:40:07,815 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user testuser@example.com.
+2026-08-10 18:40:07,815 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:07,815 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:07,815 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard does not exist for user testuser@example.com
+2026-08-10 18:40:26,812 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - Deleting all user data from the database.
+2026-08-10 18:40:26,911 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Deleted all users from the database.
+2026-08-10 18:40:26,919 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.BoardController - Deleted all boards from the database.
+2026-08-10 18:40:26,928 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardUserController - Deleted all boardUser from the database.
+2026-08-10 18:40:26,938 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Deleted all column from the database.
+2026-08-10 18:40:26,946 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Deleted all tasks from the database.
+2026-08-10 18:40:26,946 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - All boards and associated data have been deleted successfully.
+2026-08-10 18:40:26,971 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User testuser@example.com is trying to register.
+2026-08-10 18:40:26,980 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: testuser@example.com
+2026-08-10 18:40:27,003 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Inserted user testuser@example.com into the database.
+2026-08-10 18:40:27,003 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.UserDTO - User testuser@example.com saved successfully.
+2026-08-10 18:40:27,004 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - User testuser@example.com is trying to log in.
+2026-08-10 18:40:27,004 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User testuser@example.com registered successfully.
+2026-08-10 18:40:27,009 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,009 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Creating board with ID 1 for user testuser@example.com with name TestBoard
+2026-08-10 18:40:27,012 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.BoardController - Transferred ownership of board with ID 1 to new owner testuser@example.com in the database.
+2026-08-10 18:40:27,022 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Inserted column 0 with limit -1 for board 1 into the database.
+2026-08-10 18:40:27,023 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.ColumnDTO - Column 0 saved successfully to board 1 with limit -1.
+2026-08-10 18:40:27,029 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Inserted column 1 with limit -1 for board 1 into the database.
+2026-08-10 18:40:27,030 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.ColumnDTO - Column 1 saved successfully to board 1 with limit -1.
+2026-08-10 18:40:27,039 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Inserted column 2 with limit -1 for board 1 into the database.
+2026-08-10 18:40:27,040 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.ColumnDTO - Column 2 saved successfully to board 1 with limit -1.
+2026-08-10 18:40:27,040 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,048 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardUserController - Inserted boardUser with boardId - 1 and email - testuser@example.com into the database.
+2026-08-10 18:40:27,048 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardUserDTO - BoardUser testuser@example.com saved successfully to board 1.
+2026-08-10 18:40:27,049 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - User testuser@example.com is joining board TestBoard with ID 1.
+2026-08-10 18:40:27,056 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.BoardController - Inserted board with ID 1 into the database.
+2026-08-10 18:40:27,057 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardDTO - Board 1 with name 'TestBoard' saved successfully.
+2026-08-10 18:40:27,057 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Retrieving board members for board TestBoard.
+2026-08-10 18:40:27,058 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,058 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,058 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,067 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User testuser@example.com is trying to register.
+2026-08-10 18:40:27,067 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: testuser@example.com
+2026-08-10 18:40:27,071 [1] ERROR IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Error inserting user into database: constraint failed
+UNIQUE constraint failed: Users.email
+2026-08-10 18:40:27,075 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user testuser@example.com.
+2026-08-10 18:40:27,075 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,075 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,075 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,076 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being added by testuser@example.com
+2026-08-10 18:40:27,076 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,088 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Inserted task with ID 1 into the database.
+2026-08-10 18:40:27,088 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.TaskDTO - Task 1 saved successfully to board 1 in column 0.
+2026-08-10 18:40:27,088 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 1 added to column Backlog
+2026-08-10 18:40:27,102 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user invalidemail.
+2026-08-10 18:40:27,102 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user invalidemail
+2026-08-10 18:40:27,102 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user invalidemail is logged in.
+2026-08-10 18:40:27,102 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email invalidemail does not exist
+2026-08-10 18:40:27,102 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board  for user testuser@example.com.
+2026-08-10 18:40:27,103 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board  for user testuser@example.com
+2026-08-10 18:40:27,103 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,103 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board  does not exist for user testuser@example.com
+2026-08-10 18:40:27,103 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user testuser@example.com.
+2026-08-10 18:40:27,103 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,103 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,103 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,103 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 2 is being added by testuser@example.com
+2026-08-10 18:40:27,103 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,103 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardBL - The title can't be empty or only spaces
+2026-08-10 18:40:27,103 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user testuser@example.com.
+2026-08-10 18:40:27,103 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,103 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,103 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,103 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 2 is being added by testuser@example.com
+2026-08-10 18:40:27,103 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,103 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardBL - The title can't be with more than 50 characters
+2026-08-10 18:40:27,104 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user testuser@example.com.
+2026-08-10 18:40:27,104 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,104 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,104 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,104 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 2 is being added by testuser@example.com
+2026-08-10 18:40:27,104 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,104 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardBL - The description can't be with more than 300 characters or only spaces
+2026-08-10 18:40:27,105 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user testuser@example.com.
+2026-08-10 18:40:27,105 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,105 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,105 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,105 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 2 is being added by testuser@example.com
+2026-08-10 18:40:27,105 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,105 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Due date cannot be in the past
+2026-08-10 18:40:27,105 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user testuser@example.com.
+2026-08-10 18:40:27,105 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,105 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,105 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,105 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 2 is being added by testuser@example.com
+2026-08-10 18:40:27,105 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,112 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Inserted task with ID 2 into the database.
+2026-08-10 18:40:27,112 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.TaskDTO - Task 2 saved successfully to board 1 in column 0.
+2026-08-10 18:40:27,112 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 2 added to column Backlog
+2026-08-10 18:40:27,121 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user testuser@example.com.
+2026-08-10 18:40:27,121 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,121 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,121 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,121 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 3 is being added by testuser@example.com
+2026-08-10 18:40:27,121 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,127 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Inserted task with ID 3 into the database.
+2026-08-10 18:40:27,127 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.TaskDTO - Task 3 saved successfully to board 1 in column 0.
+2026-08-10 18:40:27,127 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 3 added to column Backlog
+2026-08-10 18:40:27,127 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user testuser@example.com.
+2026-08-10 18:40:27,127 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,127 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,127 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,128 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 4 is being added by testuser@example.com
+2026-08-10 18:40:27,128 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,134 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Inserted task with ID 4 into the database.
+2026-08-10 18:40:27,134 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.TaskDTO - Task 4 saved successfully to board 1 in column 0.
+2026-08-10 18:40:27,134 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 4 added to column Backlog
+2026-08-10 18:40:27,136 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user2@example.com is trying to register.
+2026-08-10 18:40:27,137 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: user2@example.com
+2026-08-10 18:40:27,144 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Inserted user user2@example.com into the database.
+2026-08-10 18:40:27,144 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.UserDTO - User user2@example.com saved successfully.
+2026-08-10 18:40:27,144 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - User user2@example.com is trying to log in.
+2026-08-10 18:40:27,144 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user2@example.com registered successfully.
+2026-08-10 18:40:27,144 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user user2@example.com.
+2026-08-10 18:40:27,144 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user user2@example.com
+2026-08-10 18:40:27,144 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user2@example.com is logged in.
+2026-08-10 18:40:27,144 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - User user2@example.com does not have any boards
+2026-08-10 18:40:27,145 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Assigning task with ID 1 on board TestBoard from testuser@example.com to testuser@example.com.
+2026-08-10 18:40:27,145 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,145 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,145 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,145 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being assigned by testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,145 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,146 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Assigning task with ID 1 from testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,146 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 1 from column Backlog
+2026-08-10 18:40:27,155 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Assigned task with ID 1 in board ID 1 to new assignee 'testuser@example.com' in the database.
+2026-08-10 18:40:27,156 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 1 is being assigned from testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,156 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Updating task due date for user testuser@example.com on board TestBoard.
+2026-08-10 18:40:27,157 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,157 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,157 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,157 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,157 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,157 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 1 from column Backlog
+2026-08-10 18:40:27,157 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 1 is being updated by testuser@example.com
+2026-08-10 18:40:27,158 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,162 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Updated due date of task with ID 1 in board ID 1 to '14-Aug-26 18:40:27' in the database.
+2026-08-10 18:40:27,163 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - the due date of the task updated
+2026-08-10 18:40:27,163 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,163 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,163 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 1 from column Backlog
+2026-08-10 18:40:27,163 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Updating task due date for user invalidemail on board TestBoard.
+2026-08-10 18:40:27,163 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user invalidemail
+2026-08-10 18:40:27,163 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user invalidemail is logged in.
+2026-08-10 18:40:27,163 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email invalidemail does not exist
+2026-08-10 18:40:27,163 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Updating task due date for user testuser@example.com on board .
+2026-08-10 18:40:27,163 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board  for user testuser@example.com
+2026-08-10 18:40:27,163 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,163 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board  does not exist for user testuser@example.com
+2026-08-10 18:40:27,164 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Updating task due date for user testuser@example.com on board TestBoard.
+2026-08-10 18:40:27,164 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,164 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,164 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,164 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task -1 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,164 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,164 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID -1 does not exist in column Backlog
+2026-08-10 18:40:27,164 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Updating task due date for user testuser@example.com on board TestBoard.
+2026-08-10 18:40:27,164 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,164 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,164 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,165 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,165 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,165 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 1 from column Backlog
+2026-08-10 18:40:27,165 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 1 is being updated by testuser@example.com
+2026-08-10 18:40:27,165 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,165 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Due date cannot be in the past
+2026-08-10 18:40:27,165 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user testuser@example.com.
+2026-08-10 18:40:27,165 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,165 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,165 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,165 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 5 is being added by testuser@example.com
+2026-08-10 18:40:27,165 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,169 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Inserted task with ID 5 into the database.
+2026-08-10 18:40:27,169 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.TaskDTO - Task 5 saved successfully to board 1 in column 0.
+2026-08-10 18:40:27,169 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 5 added to column Backlog
+2026-08-10 18:40:27,169 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Assigning task with ID 5 on board TestBoard from testuser@example.com to testuser@example.com.
+2026-08-10 18:40:27,169 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,169 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,169 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,169 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 5 is being assigned by testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,169 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,169 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Assigning task with ID 5 from testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,169 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 5 from column Backlog
+2026-08-10 18:40:27,174 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Assigned task with ID 5 in board ID 1 to new assignee 'testuser@example.com' in the database.
+2026-08-10 18:40:27,174 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 5 is being assigned from testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,174 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Advancing task with ID 5 for user testuser@example.com on board TestBoard.
+2026-08-10 18:40:27,174 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,174 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,174 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,175 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 5 is being advanced by testuser@example.com
+2026-08-10 18:40:27,175 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,175 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 5 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,175 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,175 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 5 from column Backlog
+2026-08-10 18:40:27,175 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 5 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,175 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,175 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 5 from column Backlog
+2026-08-10 18:40:27,175 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 5 from column Backlog
+2026-08-10 18:40:27,175 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Assigning task with ID 5 from testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,175 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 5 from column In Progress
+2026-08-10 18:40:27,176 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Assigned task with ID 5 in board ID 1 to new assignee 'testuser@example.com' in the database.
+2026-08-10 18:40:27,176 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 5 is being assigned from testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,177 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 5 from column Backlog
+2026-08-10 18:40:27,177 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 5 from column Backlog
+2026-08-10 18:40:27,177 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 5 removed from column Backlog
+2026-08-10 18:40:27,181 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Advanced task with ID 5 in board ID 1 to column number 1 in the database.
+2026-08-10 18:40:27,181 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 5 was advanced successfully
+2026-08-10 18:40:27,181 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Advancing task with ID 5 for user testuser@example.com on board TestBoard.
+2026-08-10 18:40:27,181 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,181 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,181 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,181 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 5 is being advanced by testuser@example.com
+2026-08-10 18:40:27,181 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,181 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 5 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,181 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,181 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 5 from column In Progress
+2026-08-10 18:40:27,181 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 5 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,181 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,181 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 5 from column In Progress
+2026-08-10 18:40:27,181 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 5 from column In Progress
+2026-08-10 18:40:27,181 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Assigning task with ID 5 from testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,181 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 5 from column Done
+2026-08-10 18:40:27,183 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Assigned task with ID 5 in board ID 1 to new assignee 'testuser@example.com' in the database.
+2026-08-10 18:40:27,183 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 5 is being assigned from testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,183 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 5 from column In Progress
+2026-08-10 18:40:27,183 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 5 from column In Progress
+2026-08-10 18:40:27,183 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 5 removed from column In Progress
+2026-08-10 18:40:27,187 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Advanced task with ID 5 in board ID 1 to column number 2 in the database.
+2026-08-10 18:40:27,187 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 5 was advanced successfully
+2026-08-10 18:40:27,187 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Updating task due date for user testuser@example.com on board TestBoard.
+2026-08-10 18:40:27,187 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,187 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,187 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,187 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 5 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,187 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,187 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 5 from column Done
+2026-08-10 18:40:27,187 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 5 is being updated by testuser@example.com
+2026-08-10 18:40:27,187 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,191 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Updated due date of task with ID 5 in board ID 1 to '20-Aug-26 18:40:27' in the database.
+2026-08-10 18:40:27,191 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - the due date of the task updated
+2026-08-10 18:40:27,191 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 5 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,191 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,191 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 5 from column Done
+2026-08-10 18:40:27,192 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,192 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Creating board with ID 2 for user testuser@example.com with name TestBoard11
+2026-08-10 18:40:27,193 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.BoardController - Transferred ownership of board with ID 2 to new owner testuser@example.com in the database.
+2026-08-10 18:40:27,197 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Inserted column 0 with limit -1 for board 2 into the database.
+2026-08-10 18:40:27,197 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.ColumnDTO - Column 0 saved successfully to board 2 with limit -1.
+2026-08-10 18:40:27,201 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Inserted column 1 with limit -1 for board 2 into the database.
+2026-08-10 18:40:27,201 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.ColumnDTO - Column 1 saved successfully to board 2 with limit -1.
+2026-08-10 18:40:27,205 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Inserted column 2 with limit -1 for board 2 into the database.
+2026-08-10 18:40:27,205 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.ColumnDTO - Column 2 saved successfully to board 2 with limit -1.
+2026-08-10 18:40:27,205 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,210 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardUserController - Inserted boardUser with boardId - 2 and email - testuser@example.com into the database.
+2026-08-10 18:40:27,210 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardUserDTO - BoardUser testuser@example.com saved successfully to board 2.
+2026-08-10 18:40:27,210 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - User testuser@example.com is joining board TestBoard11 with ID 2.
+2026-08-10 18:40:27,215 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.BoardController - Inserted board with ID 2 into the database.
+2026-08-10 18:40:27,215 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardDTO - Board 2 with name 'TestBoard11' saved successfully.
+2026-08-10 18:40:27,215 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Retrieving board members for board TestBoard11.
+2026-08-10 18:40:27,215 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard11 for user testuser@example.com
+2026-08-10 18:40:27,215 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,215 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard11 retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,215 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard11 for user testuser@example.com.
+2026-08-10 18:40:27,215 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard11 for user testuser@example.com
+2026-08-10 18:40:27,215 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,215 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard11 retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,215 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being added by testuser@example.com
+2026-08-10 18:40:27,215 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,219 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Inserted task with ID 1 into the database.
+2026-08-10 18:40:27,219 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.TaskDTO - Task 1 saved successfully to board 2 in column 0.
+2026-08-10 18:40:27,219 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 1 added to column Backlog
+2026-08-10 18:40:27,219 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Updating task due date for user testuser@example.com on board TestBoard11.
+2026-08-10 18:40:27,219 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard11 for user testuser@example.com
+2026-08-10 18:40:27,219 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,219 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard11 retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,219 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,219 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,219 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 1 from column Backlog
+2026-08-10 18:40:27,219 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 1 is being updated by testuser@example.com
+2026-08-10 18:40:27,219 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,219 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.TaskBL - The task can not be updated by someone else than the assignee
+2026-08-10 18:40:27,220 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,220 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,220 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,220 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,220 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,220 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 1 from column Backlog
+2026-08-10 18:40:27,220 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 1 is being updated by testuser@example.com
+2026-08-10 18:40:27,220 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,224 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Updated title of task with ID 1 in board ID 1 to 'Updated Task Title' in the database.
+2026-08-10 18:40:27,225 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - the title of the task updated
+2026-08-10 18:40:27,225 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,225 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,225 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 1 from column Backlog
+2026-08-10 18:40:27,225 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user invalidemail
+2026-08-10 18:40:27,225 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user invalidemail is logged in.
+2026-08-10 18:40:27,225 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email invalidemail does not exist
+2026-08-10 18:40:27,225 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board  for user testuser@example.com
+2026-08-10 18:40:27,225 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,225 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board  does not exist for user testuser@example.com
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task -1 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,226 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID -1 does not exist in column Backlog
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 1 from column Backlog
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 1 is being updated by testuser@example.com
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,226 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.TaskBL - The title can not be empty or only spaces
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 1 from column Backlog
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 1 is being updated by testuser@example.com
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,226 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.TaskBL - The title can not be with more than 50 characters
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user testuser@example.com.
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 6 is being added by testuser@example.com
+2026-08-10 18:40:27,226 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,230 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Inserted task with ID 6 into the database.
+2026-08-10 18:40:27,230 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.TaskDTO - Task 6 saved successfully to board 1 in column 0.
+2026-08-10 18:40:27,230 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 6 added to column Backlog
+2026-08-10 18:40:27,230 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Assigning task with ID 6 on board TestBoard from testuser@example.com to testuser@example.com.
+2026-08-10 18:40:27,230 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,230 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,230 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,230 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 6 is being assigned by testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,230 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,230 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Assigning task with ID 6 from testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,231 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 6 from column Backlog
+2026-08-10 18:40:27,234 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Assigned task with ID 6 in board ID 1 to new assignee 'testuser@example.com' in the database.
+2026-08-10 18:40:27,234 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 6 is being assigned from testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,234 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Advancing task with ID 6 for user testuser@example.com on board TestBoard.
+2026-08-10 18:40:27,234 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,234 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,234 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,234 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 6 is being advanced by testuser@example.com
+2026-08-10 18:40:27,234 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,234 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 6 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,234 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,234 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 6 from column Backlog
+2026-08-10 18:40:27,234 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 6 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,234 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,234 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 6 from column Backlog
+2026-08-10 18:40:27,234 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 6 from column Backlog
+2026-08-10 18:40:27,234 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Assigning task with ID 6 from testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,234 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 6 from column In Progress
+2026-08-10 18:40:27,235 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Assigned task with ID 6 in board ID 1 to new assignee 'testuser@example.com' in the database.
+2026-08-10 18:40:27,235 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 6 is being assigned from testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,236 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 6 from column Backlog
+2026-08-10 18:40:27,236 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 6 from column Backlog
+2026-08-10 18:40:27,236 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 6 removed from column Backlog
+2026-08-10 18:40:27,239 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Advanced task with ID 6 in board ID 1 to column number 1 in the database.
+2026-08-10 18:40:27,239 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 6 was advanced successfully
+2026-08-10 18:40:27,239 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Advancing task with ID 6 for user testuser@example.com on board TestBoard.
+2026-08-10 18:40:27,239 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,239 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,239 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,239 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 6 is being advanced by testuser@example.com
+2026-08-10 18:40:27,239 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,239 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 6 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,239 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,239 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 6 from column In Progress
+2026-08-10 18:40:27,239 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 6 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,239 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,239 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 6 from column In Progress
+2026-08-10 18:40:27,239 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 6 from column In Progress
+2026-08-10 18:40:27,239 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Assigning task with ID 6 from testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,239 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 6 from column Done
+2026-08-10 18:40:27,240 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Assigned task with ID 6 in board ID 1 to new assignee 'testuser@example.com' in the database.
+2026-08-10 18:40:27,240 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 6 is being assigned from testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,240 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 6 from column In Progress
+2026-08-10 18:40:27,240 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 6 from column In Progress
+2026-08-10 18:40:27,240 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 6 removed from column In Progress
+2026-08-10 18:40:27,244 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Advanced task with ID 6 in board ID 1 to column number 2 in the database.
+2026-08-10 18:40:27,244 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 6 was advanced successfully
+2026-08-10 18:40:27,244 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,244 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,244 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,244 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 6 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,244 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,244 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 6 from column Done
+2026-08-10 18:40:27,244 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 6 is being updated by testuser@example.com
+2026-08-10 18:40:27,244 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,247 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Updated title of task with ID 6 in board ID 1 to 'Updated Task Title' in the database.
+2026-08-10 18:40:27,247 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - the title of the task updated
+2026-08-10 18:40:27,247 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 6 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,247 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,247 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 6 from column Done
+2026-08-10 18:40:27,248 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,248 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Creating board with ID 3 for user testuser@example.com with name TestBoard100
+2026-08-10 18:40:27,249 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.BoardController - Transferred ownership of board with ID 3 to new owner testuser@example.com in the database.
+2026-08-10 18:40:27,253 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Inserted column 0 with limit -1 for board 3 into the database.
+2026-08-10 18:40:27,253 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.ColumnDTO - Column 0 saved successfully to board 3 with limit -1.
+2026-08-10 18:40:27,258 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Inserted column 1 with limit -1 for board 3 into the database.
+2026-08-10 18:40:27,258 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.ColumnDTO - Column 1 saved successfully to board 3 with limit -1.
+2026-08-10 18:40:27,262 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Inserted column 2 with limit -1 for board 3 into the database.
+2026-08-10 18:40:27,262 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.ColumnDTO - Column 2 saved successfully to board 3 with limit -1.
+2026-08-10 18:40:27,262 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,267 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardUserController - Inserted boardUser with boardId - 3 and email - testuser@example.com into the database.
+2026-08-10 18:40:27,267 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardUserDTO - BoardUser testuser@example.com saved successfully to board 3.
+2026-08-10 18:40:27,267 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - User testuser@example.com is joining board TestBoard100 with ID 3.
+2026-08-10 18:40:27,273 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.BoardController - Inserted board with ID 3 into the database.
+2026-08-10 18:40:27,273 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardDTO - Board 3 with name 'TestBoard100' saved successfully.
+2026-08-10 18:40:27,273 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Retrieving board members for board TestBoard100.
+2026-08-10 18:40:27,274 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard100 for user testuser@example.com
+2026-08-10 18:40:27,274 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,274 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard100 retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,274 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard100 for user testuser@example.com.
+2026-08-10 18:40:27,274 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard100 for user testuser@example.com
+2026-08-10 18:40:27,274 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,274 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard100 retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,274 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being added by testuser@example.com
+2026-08-10 18:40:27,274 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,278 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Inserted task with ID 1 into the database.
+2026-08-10 18:40:27,279 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.TaskDTO - Task 1 saved successfully to board 3 in column 0.
+2026-08-10 18:40:27,279 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 1 added to column Backlog
+2026-08-10 18:40:27,279 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard100 for user testuser@example.com
+2026-08-10 18:40:27,279 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,279 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard100 retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,279 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,279 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,279 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 1 from column Backlog
+2026-08-10 18:40:27,279 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 1 is being updated by testuser@example.com
+2026-08-10 18:40:27,279 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,279 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.TaskBL - The task can not be updated by someone else than the assignee
+2026-08-10 18:40:27,280 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Updating task description for user testuser@example.com on board TestBoard.
+2026-08-10 18:40:27,280 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,280 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,280 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,280 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,280 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,280 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 1 from column Backlog
+2026-08-10 18:40:27,280 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 1 is being updated by testuser@example.com
+2026-08-10 18:40:27,280 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,289 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Updated description of task with ID 1 in board ID 1 to 'Updated Task Description' in the database.
+2026-08-10 18:40:27,289 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - the description of the task updated
+2026-08-10 18:40:27,289 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,289 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,289 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 1 from column Backlog
+2026-08-10 18:40:27,289 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Updating task description for user invalidemail on board TestBoard.
+2026-08-10 18:40:27,289 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user invalidemail
+2026-08-10 18:40:27,289 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user invalidemail is logged in.
+2026-08-10 18:40:27,289 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email invalidemail does not exist
+2026-08-10 18:40:27,290 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Updating task description for user testuser@example.com on board .
+2026-08-10 18:40:27,290 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board  for user testuser@example.com
+2026-08-10 18:40:27,290 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,290 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board  does not exist for user testuser@example.com
+2026-08-10 18:40:27,290 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Updating task description for user testuser@example.com on board TestBoard.
+2026-08-10 18:40:27,290 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,290 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,290 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,290 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task -1 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,290 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,290 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID -1 does not exist in column Backlog
+2026-08-10 18:40:27,290 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Updating task description for user testuser@example.com on board TestBoard.
+2026-08-10 18:40:27,290 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,290 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,290 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,290 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,290 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,290 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 1 from column Backlog
+2026-08-10 18:40:27,290 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 1 is being updated by testuser@example.com
+2026-08-10 18:40:27,290 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,290 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.TaskBL - The description can't be with more than 300 characters or only spaces
+2026-08-10 18:40:27,291 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user testuser@example.com.
+2026-08-10 18:40:27,291 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,291 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,291 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,291 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 7 is being added by testuser@example.com
+2026-08-10 18:40:27,291 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,296 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Inserted task with ID 7 into the database.
+2026-08-10 18:40:27,296 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.TaskDTO - Task 7 saved successfully to board 1 in column 0.
+2026-08-10 18:40:27,296 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 7 added to column Backlog
+2026-08-10 18:40:27,296 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Assigning task with ID 7 on board TestBoard from testuser@example.com to testuser@example.com.
+2026-08-10 18:40:27,296 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,296 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,296 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,296 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 7 is being assigned by testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,296 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,296 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Assigning task with ID 7 from testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,296 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 7 from column Backlog
+2026-08-10 18:40:27,301 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Assigned task with ID 7 in board ID 1 to new assignee 'testuser@example.com' in the database.
+2026-08-10 18:40:27,301 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 7 is being assigned from testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,302 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Advancing task with ID 7 for user testuser@example.com on board TestBoard.
+2026-08-10 18:40:27,302 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,302 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,302 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,302 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 7 is being advanced by testuser@example.com
+2026-08-10 18:40:27,302 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,302 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 7 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,302 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,302 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 7 from column Backlog
+2026-08-10 18:40:27,302 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 7 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,302 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,302 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 7 from column Backlog
+2026-08-10 18:40:27,302 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 7 from column Backlog
+2026-08-10 18:40:27,302 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Assigning task with ID 7 from testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,302 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 7 from column In Progress
+2026-08-10 18:40:27,303 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Assigned task with ID 7 in board ID 1 to new assignee 'testuser@example.com' in the database.
+2026-08-10 18:40:27,303 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 7 is being assigned from testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,303 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 7 from column Backlog
+2026-08-10 18:40:27,303 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 7 from column Backlog
+2026-08-10 18:40:27,303 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 7 removed from column Backlog
+2026-08-10 18:40:27,307 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Advanced task with ID 7 in board ID 1 to column number 1 in the database.
+2026-08-10 18:40:27,307 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 7 was advanced successfully
+2026-08-10 18:40:27,307 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Advancing task with ID 7 for user testuser@example.com on board TestBoard.
+2026-08-10 18:40:27,307 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,307 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,307 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,307 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 7 is being advanced by testuser@example.com
+2026-08-10 18:40:27,307 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,307 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 7 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,307 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,307 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 7 from column In Progress
+2026-08-10 18:40:27,307 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 7 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,307 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,307 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 7 from column In Progress
+2026-08-10 18:40:27,307 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 7 from column In Progress
+2026-08-10 18:40:27,307 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Assigning task with ID 7 from testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,307 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 7 from column Done
+2026-08-10 18:40:27,308 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Assigned task with ID 7 in board ID 1 to new assignee 'testuser@example.com' in the database.
+2026-08-10 18:40:27,308 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 7 is being assigned from testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,308 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 7 from column In Progress
+2026-08-10 18:40:27,308 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 7 from column In Progress
+2026-08-10 18:40:27,308 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 7 removed from column In Progress
+2026-08-10 18:40:27,313 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Advanced task with ID 7 in board ID 1 to column number 2 in the database.
+2026-08-10 18:40:27,313 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 7 was advanced successfully
+2026-08-10 18:40:27,313 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Updating task description for user testuser@example.com on board TestBoard.
+2026-08-10 18:40:27,313 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,313 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,313 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,313 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 7 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,313 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,313 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 7 from column Done
+2026-08-10 18:40:27,313 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 7 is being updated by testuser@example.com
+2026-08-10 18:40:27,313 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,318 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Updated description of task with ID 7 in board ID 1 to 'Updated Task Description' in the database.
+2026-08-10 18:40:27,318 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - the description of the task updated
+2026-08-10 18:40:27,318 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 7 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,318 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,318 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 7 from column Done
+2026-08-10 18:40:27,319 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,319 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Creating board with ID 4 for user testuser@example.com with name TestBoard101
+2026-08-10 18:40:27,320 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.BoardController - Transferred ownership of board with ID 4 to new owner testuser@example.com in the database.
+2026-08-10 18:40:27,324 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Inserted column 0 with limit -1 for board 4 into the database.
+2026-08-10 18:40:27,324 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.ColumnDTO - Column 0 saved successfully to board 4 with limit -1.
+2026-08-10 18:40:27,328 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Inserted column 1 with limit -1 for board 4 into the database.
+2026-08-10 18:40:27,328 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.ColumnDTO - Column 1 saved successfully to board 4 with limit -1.
+2026-08-10 18:40:27,332 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Inserted column 2 with limit -1 for board 4 into the database.
+2026-08-10 18:40:27,332 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.ColumnDTO - Column 2 saved successfully to board 4 with limit -1.
+2026-08-10 18:40:27,332 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,336 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardUserController - Inserted boardUser with boardId - 4 and email - testuser@example.com into the database.
+2026-08-10 18:40:27,336 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardUserDTO - BoardUser testuser@example.com saved successfully to board 4.
+2026-08-10 18:40:27,336 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - User testuser@example.com is joining board TestBoard101 with ID 4.
+2026-08-10 18:40:27,340 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.BoardController - Inserted board with ID 4 into the database.
+2026-08-10 18:40:27,340 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardDTO - Board 4 with name 'TestBoard101' saved successfully.
+2026-08-10 18:40:27,340 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Retrieving board members for board TestBoard101.
+2026-08-10 18:40:27,340 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard101 for user testuser@example.com
+2026-08-10 18:40:27,340 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,340 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard101 retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,340 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard101 for user testuser@example.com.
+2026-08-10 18:40:27,340 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard101 for user testuser@example.com
+2026-08-10 18:40:27,340 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,340 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard101 retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,340 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being added by testuser@example.com
+2026-08-10 18:40:27,340 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,344 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Inserted task with ID 1 into the database.
+2026-08-10 18:40:27,344 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.TaskDTO - Task 1 saved successfully to board 4 in column 0.
+2026-08-10 18:40:27,344 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 1 added to column Backlog
+2026-08-10 18:40:27,344 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Updating task description for user testuser@example.com on board TestBoard101.
+2026-08-10 18:40:27,344 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard101 for user testuser@example.com
+2026-08-10 18:40:27,344 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,344 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard101 retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,344 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being retrieved by testuser@example.com
+2026-08-10 18:40:27,344 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,344 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 1 from column Backlog
+2026-08-10 18:40:27,344 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 1 is being updated by testuser@example.com
+2026-08-10 18:40:27,344 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,344 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.TaskBL - The task can not be updated by someone else than the assignee
+2026-08-10 18:40:27,344 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user testuser@example.com.
+2026-08-10 18:40:27,344 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,345 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,345 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,345 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 8 is being added by testuser@example.com
+2026-08-10 18:40:27,345 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,348 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Inserted task with ID 8 into the database.
+2026-08-10 18:40:27,348 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.TaskDTO - Task 8 saved successfully to board 1 in column 0.
+2026-08-10 18:40:27,348 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 8 added to column Backlog
+2026-08-10 18:40:27,349 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Assigning task with ID 1 on board TestBoard from testuser@example.com to testuser@example.com.
+2026-08-10 18:40:27,349 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,349 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,349 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,349 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being assigned by testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,349 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,349 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Assigning task with ID 1 from testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,349 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 1 from column Backlog
+2026-08-10 18:40:27,350 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Assigned task with ID 1 in board ID 1 to new assignee 'testuser@example.com' in the database.
+2026-08-10 18:40:27,350 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 1 is being assigned from testuser@example.com to testuser@example.com
+2026-08-10 18:40:27,350 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Deleting task with ID 1 for user testuser@example.com on board TestBoard.
+2026-08-10 18:40:27,350 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,350 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,350 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,350 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being deleted by testuser@example.com
+2026-08-10 18:40:27,350 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,350 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 1 from column Backlog
+2026-08-10 18:40:27,350 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 1 from column Backlog
+2026-08-10 18:40:27,354 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Deleted task with ID 1 from board ID 1 in the database.
+2026-08-10 18:40:27,354 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 1 removed from column Backlog
+2026-08-10 18:40:27,354 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Deleting task with ID 1 for user invalidemail on board TestBoard.
+2026-08-10 18:40:27,354 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user invalidemail
+2026-08-10 18:40:27,354 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user invalidemail is logged in.
+2026-08-10 18:40:27,354 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email invalidemail does not exist
+2026-08-10 18:40:27,355 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Deleting task with ID 1 for user testuser@example.com on board .
+2026-08-10 18:40:27,355 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board  for user testuser@example.com
+2026-08-10 18:40:27,355 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,355 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board  does not exist for user testuser@example.com
+2026-08-10 18:40:27,355 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Deleting task with ID -1 for user testuser@example.com on board TestBoard.
+2026-08-10 18:40:27,355 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,355 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,355 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,355 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task -1 is being deleted by testuser@example.com
+2026-08-10 18:40:27,355 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,355 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID -1 does not exist in column Backlog
+2026-08-10 18:40:27,355 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Deleting task with ID 9999 for user testuser@example.com on board TestBoard.
+2026-08-10 18:40:27,355 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser@example.com
+2026-08-10 18:40:27,355 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,355 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser@example.com
+2026-08-10 18:40:27,355 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 9999 is being deleted by testuser@example.com
+2026-08-10 18:40:27,355 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,355 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 9999 does not exist in column Backlog
+2026-08-10 18:40:27,355 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User testuser1@example.com is trying to register.
+2026-08-10 18:40:27,355 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: testuser1@example.com
+2026-08-10 18:40:27,359 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Inserted user testuser1@example.com into the database.
+2026-08-10 18:40:27,359 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.UserDTO - User testuser1@example.com saved successfully.
+2026-08-10 18:40:27,359 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - User testuser1@example.com is trying to log in.
+2026-08-10 18:40:27,359 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User testuser1@example.com registered successfully.
+2026-08-10 18:40:27,359 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser1@example.com is logged in.
+2026-08-10 18:40:27,359 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Creating board with ID 5 for user testuser1@example.com with name TestBoard
+2026-08-10 18:40:27,360 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.BoardController - Transferred ownership of board with ID 5 to new owner testuser1@example.com in the database.
+2026-08-10 18:40:27,364 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Inserted column 0 with limit -1 for board 5 into the database.
+2026-08-10 18:40:27,364 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.ColumnDTO - Column 0 saved successfully to board 5 with limit -1.
+2026-08-10 18:40:27,367 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Inserted column 1 with limit -1 for board 5 into the database.
+2026-08-10 18:40:27,367 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.ColumnDTO - Column 1 saved successfully to board 5 with limit -1.
+2026-08-10 18:40:27,371 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Inserted column 2 with limit -1 for board 5 into the database.
+2026-08-10 18:40:27,371 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.ColumnDTO - Column 2 saved successfully to board 5 with limit -1.
+2026-08-10 18:40:27,371 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser1@example.com is logged in.
+2026-08-10 18:40:27,374 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardUserController - Inserted boardUser with boardId - 5 and email - testuser1@example.com into the database.
+2026-08-10 18:40:27,375 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardUserDTO - BoardUser testuser1@example.com saved successfully to board 5.
+2026-08-10 18:40:27,375 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - User testuser1@example.com is joining board TestBoard with ID 5.
+2026-08-10 18:40:27,379 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.BoardController - Inserted board with ID 5 into the database.
+2026-08-10 18:40:27,379 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardDTO - Board 5 with name 'TestBoard' saved successfully.
+2026-08-10 18:40:27,379 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Retrieving board members for board TestBoard.
+2026-08-10 18:40:27,379 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser1@example.com
+2026-08-10 18:40:27,379 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser1@example.com is logged in.
+2026-08-10 18:40:27,379 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser1@example.com
+2026-08-10 18:40:27,379 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user testuser1@example.com.
+2026-08-10 18:40:27,379 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser1@example.com
+2026-08-10 18:40:27,379 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser1@example.com is logged in.
+2026-08-10 18:40:27,379 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser1@example.com
+2026-08-10 18:40:27,379 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being added by testuser1@example.com
+2026-08-10 18:40:27,379 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser1@example.com is logged in.
+2026-08-10 18:40:27,383 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Inserted task with ID 1 into the database.
+2026-08-10 18:40:27,383 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.TaskDTO - Task 1 saved successfully to board 5 in column 0.
+2026-08-10 18:40:27,383 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 1 added to column Backlog
+2026-08-10 18:40:27,383 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Deleting task with ID 1 for user testuser1@example.com on board TestBoard.
+2026-08-10 18:40:27,383 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user testuser1@example.com
+2026-08-10 18:40:27,383 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser1@example.com is logged in.
+2026-08-10 18:40:27,383 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user testuser1@example.com
+2026-08-10 18:40:27,383 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being deleted by testuser1@example.com
+2026-08-10 18:40:27,383 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser1@example.com is logged in.
+2026-08-10 18:40:27,383 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 1 from column Backlog
+2026-08-10 18:40:27,383 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - The task can not be removed by someone not the assignee
+2026-08-10 18:40:27,383 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user1@example.com is trying to register.
+2026-08-10 18:40:27,383 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: user1@example.com
+2026-08-10 18:40:27,388 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Inserted user user1@example.com into the database.
+2026-08-10 18:40:27,388 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.UserDTO - User user1@example.com saved successfully.
+2026-08-10 18:40:27,388 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - User user1@example.com is trying to log in.
+2026-08-10 18:40:27,388 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user1@example.com registered successfully.
+2026-08-10 18:40:27,388 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,388 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Creating board with ID 6 for user user1@example.com with name TestBoard
+2026-08-10 18:40:27,389 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.BoardController - Transferred ownership of board with ID 6 to new owner user1@example.com in the database.
+2026-08-10 18:40:27,393 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Inserted column 0 with limit -1 for board 6 into the database.
+2026-08-10 18:40:27,393 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.ColumnDTO - Column 0 saved successfully to board 6 with limit -1.
+2026-08-10 18:40:27,397 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Inserted column 1 with limit -1 for board 6 into the database.
+2026-08-10 18:40:27,397 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.ColumnDTO - Column 1 saved successfully to board 6 with limit -1.
+2026-08-10 18:40:27,403 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Inserted column 2 with limit -1 for board 6 into the database.
+2026-08-10 18:40:27,403 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.ColumnDTO - Column 2 saved successfully to board 6 with limit -1.
+2026-08-10 18:40:27,403 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,408 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardUserController - Inserted boardUser with boardId - 6 and email - user1@example.com into the database.
+2026-08-10 18:40:27,408 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardUserDTO - BoardUser user1@example.com saved successfully to board 6.
+2026-08-10 18:40:27,408 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - User user1@example.com is joining board TestBoard with ID 6.
+2026-08-10 18:40:27,414 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.BoardController - Inserted board with ID 6 into the database.
+2026-08-10 18:40:27,414 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardDTO - Board 6 with name 'TestBoard' saved successfully.
+2026-08-10 18:40:27,414 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Retrieving board members for board TestBoard.
+2026-08-10 18:40:27,414 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user user1@example.com
+2026-08-10 18:40:27,414 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,414 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user user1@example.com
+2026-08-10 18:40:27,414 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user user1@example.com.
+2026-08-10 18:40:27,414 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user user1@example.com
+2026-08-10 18:40:27,414 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,414 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user user1@example.com
+2026-08-10 18:40:27,414 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being added by user1@example.com
+2026-08-10 18:40:27,414 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,418 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Inserted task with ID 1 into the database.
+2026-08-10 18:40:27,418 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.TaskDTO - Task 1 saved successfully to board 6 in column 0.
+2026-08-10 18:40:27,418 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 1 added to column Backlog
+2026-08-10 18:40:27,418 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Assigning task with ID 1 on board TestBoard from user1@example.com to user1@example.com.
+2026-08-10 18:40:27,418 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user user1@example.com
+2026-08-10 18:40:27,418 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,418 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user user1@example.com
+2026-08-10 18:40:27,418 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being assigned by user1@example.com to user1@example.com
+2026-08-10 18:40:27,418 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,418 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Assigning task with ID 1 from user1@example.com to user1@example.com
+2026-08-10 18:40:27,418 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 1 from column Backlog
+2026-08-10 18:40:27,423 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Assigned task with ID 1 in board ID 6 to new assignee 'user1@example.com' in the database.
+2026-08-10 18:40:27,423 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 1 is being assigned from user1@example.com to user1@example.com
+2026-08-10 18:40:27,424 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user1@example.com is trying to register.
+2026-08-10 18:40:27,424 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user1@example.com already exists.
+2026-08-10 18:40:27,424 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,424 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board with name TestBoard already exists for user user1@example.com.
+2026-08-10 18:40:27,424 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user user1@example.com.
+2026-08-10 18:40:27,424 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user user1@example.com
+2026-08-10 18:40:27,424 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,424 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user user1@example.com
+2026-08-10 18:40:27,424 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 2 is being added by user1@example.com
+2026-08-10 18:40:27,424 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,428 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Inserted task with ID 2 into the database.
+2026-08-10 18:40:27,428 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.TaskDTO - Task 2 saved successfully to board 6 in column 0.
+2026-08-10 18:40:27,428 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 2 added to column Backlog
+2026-08-10 18:40:27,428 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Assigning task with ID -1 on board TestBoard from user1@example.com to user1@example.com.
+2026-08-10 18:40:27,428 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user user1@example.com
+2026-08-10 18:40:27,428 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,428 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user user1@example.com
+2026-08-10 18:40:27,428 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task -1 is being assigned by user1@example.com to user1@example.com
+2026-08-10 18:40:27,428 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,428 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - The task ID is not valid
+2026-08-10 18:40:27,429 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user1@example.com is trying to register.
+2026-08-10 18:40:27,429 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user1@example.com already exists.
+2026-08-10 18:40:27,429 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user2@example.com is trying to register.
+2026-08-10 18:40:27,429 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user2@example.com already exists.
+2026-08-10 18:40:27,429 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user3@example.com is trying to register.
+2026-08-10 18:40:27,429 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: user3@example.com
+2026-08-10 18:40:27,433 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Inserted user user3@example.com into the database.
+2026-08-10 18:40:27,433 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.UserDTO - User user3@example.com saved successfully.
+2026-08-10 18:40:27,433 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - User user3@example.com is trying to log in.
+2026-08-10 18:40:27,433 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user3@example.com registered successfully.
+2026-08-10 18:40:27,433 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,433 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board with name TestBoard already exists for user user1@example.com.
+2026-08-10 18:40:27,434 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user2@example.com is logged in.
+2026-08-10 18:40:27,437 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardUserController - Inserted boardUser with boardId - 6 and email - user2@example.com into the database.
+2026-08-10 18:40:27,437 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardUserDTO - BoardUser user2@example.com saved successfully to board 6.
+2026-08-10 18:40:27,437 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding new board TestBoard for user user2@example.com.
+2026-08-10 18:40:27,437 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - User user2@example.com is joining board TestBoard with ID 6.
+2026-08-10 18:40:27,438 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user3@example.com is logged in.
+2026-08-10 18:40:27,442 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardUserController - Inserted boardUser with boardId - 6 and email - user3@example.com into the database.
+2026-08-10 18:40:27,442 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardUserDTO - BoardUser user3@example.com saved successfully to board 6.
+2026-08-10 18:40:27,442 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding new board TestBoard for user user3@example.com.
+2026-08-10 18:40:27,442 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - User user3@example.com is joining board TestBoard with ID 6.
+2026-08-10 18:40:27,442 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user user1@example.com.
+2026-08-10 18:40:27,442 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user user1@example.com
+2026-08-10 18:40:27,442 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,442 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user user1@example.com
+2026-08-10 18:40:27,442 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 3 is being added by user1@example.com
+2026-08-10 18:40:27,442 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,446 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Inserted task with ID 3 into the database.
+2026-08-10 18:40:27,446 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.TaskDTO - Task 3 saved successfully to board 6 in column 0.
+2026-08-10 18:40:27,446 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 3 added to column Backlog
+2026-08-10 18:40:27,446 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Assigning task with ID 1 on board TestBoard from user1@example.com to user2@example.com.
+2026-08-10 18:40:27,446 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user user1@example.com
+2026-08-10 18:40:27,446 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,446 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user user1@example.com
+2026-08-10 18:40:27,446 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being assigned by user1@example.com to user2@example.com
+2026-08-10 18:40:27,446 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,446 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Assigning task with ID 1 from user1@example.com to user2@example.com
+2026-08-10 18:40:27,446 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 1 from column Backlog
+2026-08-10 18:40:27,450 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Assigned task with ID 1 in board ID 6 to new assignee 'user2@example.com' in the database.
+2026-08-10 18:40:27,450 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 1 is being assigned from user1@example.com to user2@example.com
+2026-08-10 18:40:27,450 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Assigning task with ID 1 on board TestBoard from user1@example.com to user3@example.com.
+2026-08-10 18:40:27,450 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user user1@example.com
+2026-08-10 18:40:27,450 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,450 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user user1@example.com
+2026-08-10 18:40:27,450 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being assigned by user1@example.com to user3@example.com
+2026-08-10 18:40:27,450 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,450 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Assigning task with ID 1 from user1@example.com to user3@example.com
+2026-08-10 18:40:27,450 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 1 from column Backlog
+2026-08-10 18:40:27,450 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.TaskBL - User who is not the assignee try to assign the task to someone else
+2026-08-10 18:40:27,451 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user1@example.com is trying to register.
+2026-08-10 18:40:27,451 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user1@example.com already exists.
+2026-08-10 18:40:27,451 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user210@example.com is trying to register.
+2026-08-10 18:40:27,451 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: user210@example.com
+2026-08-10 18:40:27,456 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Inserted user user210@example.com into the database.
+2026-08-10 18:40:27,456 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.UserDTO - User user210@example.com saved successfully.
+2026-08-10 18:40:27,456 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - User user210@example.com is trying to log in.
+2026-08-10 18:40:27,456 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user210@example.com registered successfully.
+2026-08-10 18:40:27,456 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,456 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board with name TestBoard already exists for user user1@example.com.
+2026-08-10 18:40:27,456 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user user1@example.com.
+2026-08-10 18:40:27,456 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user user1@example.com
+2026-08-10 18:40:27,456 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,456 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user user1@example.com
+2026-08-10 18:40:27,456 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 4 is being added by user1@example.com
+2026-08-10 18:40:27,456 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,460 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Inserted task with ID 4 into the database.
+2026-08-10 18:40:27,460 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.TaskDTO - Task 4 saved successfully to board 6 in column 0.
+2026-08-10 18:40:27,461 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 4 added to column Backlog
+2026-08-10 18:40:27,461 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Assigning task with ID 4 on board TestBoard from user1@example.com to user1@example.com.
+2026-08-10 18:40:27,461 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user user1@example.com
+2026-08-10 18:40:27,461 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,461 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user user1@example.com
+2026-08-10 18:40:27,461 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 4 is being assigned by user1@example.com to user1@example.com
+2026-08-10 18:40:27,461 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,461 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Assigning task with ID 4 from user1@example.com to user1@example.com
+2026-08-10 18:40:27,461 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 4 from column Backlog
+2026-08-10 18:40:27,465 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Assigned task with ID 4 in board ID 6 to new assignee 'user1@example.com' in the database.
+2026-08-10 18:40:27,465 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 4 is being assigned from user1@example.com to user1@example.com
+2026-08-10 18:40:27,465 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Assigning task with ID 4 on board TestBoard from user1@example.com to user210@example.com.
+2026-08-10 18:40:27,465 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user user1@example.com
+2026-08-10 18:40:27,465 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,465 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user user1@example.com
+2026-08-10 18:40:27,465 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 4 is being assigned by user1@example.com to user210@example.com
+2026-08-10 18:40:27,465 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,465 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardBL - the new assignee is not a member of the board
+2026-08-10 18:40:27,466 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user5@example.com is trying to register.
+2026-08-10 18:40:27,466 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: user5@example.com
+2026-08-10 18:40:27,470 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Inserted user user5@example.com into the database.
+2026-08-10 18:40:27,471 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.UserDTO - User user5@example.com saved successfully.
+2026-08-10 18:40:27,471 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - User user5@example.com is trying to log in.
+2026-08-10 18:40:27,471 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user5@example.com registered successfully.
+2026-08-10 18:40:27,471 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user6@example.com is trying to register.
+2026-08-10 18:40:27,471 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: user6@example.com
+2026-08-10 18:40:27,476 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Inserted user user6@example.com into the database.
+2026-08-10 18:40:27,476 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.UserDTO - User user6@example.com saved successfully.
+2026-08-10 18:40:27,476 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - User user6@example.com is trying to log in.
+2026-08-10 18:40:27,476 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user6@example.com registered successfully.
+2026-08-10 18:40:27,476 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user5@example.com is logged in.
+2026-08-10 18:40:27,476 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Creating board with ID 7 for user user5@example.com with name TestBoard
+2026-08-10 18:40:27,478 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.BoardController - Transferred ownership of board with ID 7 to new owner user5@example.com in the database.
+2026-08-10 18:40:27,481 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Inserted column 0 with limit -1 for board 7 into the database.
+2026-08-10 18:40:27,481 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.ColumnDTO - Column 0 saved successfully to board 7 with limit -1.
+2026-08-10 18:40:27,486 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Inserted column 1 with limit -1 for board 7 into the database.
+2026-08-10 18:40:27,486 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.ColumnDTO - Column 1 saved successfully to board 7 with limit -1.
+2026-08-10 18:40:27,490 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Inserted column 2 with limit -1 for board 7 into the database.
+2026-08-10 18:40:27,490 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.ColumnDTO - Column 2 saved successfully to board 7 with limit -1.
+2026-08-10 18:40:27,490 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user5@example.com is logged in.
+2026-08-10 18:40:27,495 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardUserController - Inserted boardUser with boardId - 7 and email - user5@example.com into the database.
+2026-08-10 18:40:27,495 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardUserDTO - BoardUser user5@example.com saved successfully to board 7.
+2026-08-10 18:40:27,495 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - User user5@example.com is joining board TestBoard with ID 7.
+2026-08-10 18:40:27,501 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.BoardController - Inserted board with ID 7 into the database.
+2026-08-10 18:40:27,501 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.BoardDTO - Board 7 with name 'TestBoard' saved successfully.
+2026-08-10 18:40:27,501 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Retrieving board members for board TestBoard.
+2026-08-10 18:40:27,501 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user user5@example.com
+2026-08-10 18:40:27,501 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user5@example.com is logged in.
+2026-08-10 18:40:27,501 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user user5@example.com
+2026-08-10 18:40:27,501 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board TestBoard for user user5@example.com.
+2026-08-10 18:40:27,501 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user user5@example.com
+2026-08-10 18:40:27,501 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user5@example.com is logged in.
+2026-08-10 18:40:27,501 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user user5@example.com
+2026-08-10 18:40:27,501 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being added by user5@example.com
+2026-08-10 18:40:27,501 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user5@example.com is logged in.
+2026-08-10 18:40:27,507 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Inserted task with ID 1 into the database.
+2026-08-10 18:40:27,508 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.TaskDTO - Task 1 saved successfully to board 7 in column 0.
+2026-08-10 18:40:27,508 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Task with ID 1 added to column Backlog
+2026-08-10 18:40:27,508 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Assigning task with ID 1 on board TestBoard from user5@example.com to user5@example.com.
+2026-08-10 18:40:27,508 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user user5@example.com
+2026-08-10 18:40:27,508 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user5@example.com is logged in.
+2026-08-10 18:40:27,508 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user user5@example.com
+2026-08-10 18:40:27,508 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being assigned by user5@example.com to user5@example.com
+2026-08-10 18:40:27,508 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user5@example.com is logged in.
+2026-08-10 18:40:27,508 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Assigning task with ID 1 from user5@example.com to user5@example.com
+2026-08-10 18:40:27,508 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.ColumnBL - Retrieved task with ID 1 from column Backlog
+2026-08-10 18:40:27,513 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.TaskController - Assigned task with ID 1 in board ID 7 to new assignee 'user5@example.com' in the database.
+2026-08-10 18:40:27,513 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.TaskBL - Task 1 is being assigned from user5@example.com to user5@example.com
+2026-08-10 18:40:27,513 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Assigning task with ID 1 on board TestBoard from user5@example.com to user6@example.com.
+2026-08-10 18:40:27,513 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board TestBoard for user user5@example.com
+2026-08-10 18:40:27,513 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user5@example.com is logged in.
+2026-08-10 18:40:27,513 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board TestBoard retrieved successfully for user user5@example.com
+2026-08-10 18:40:27,513 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardBL - Task 1 is being assigned by user5@example.com to user6@example.com
+2026-08-10 18:40:27,513 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user5@example.com is logged in.
+2026-08-10 18:40:27,513 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardBL - the new assignee is not a member of the board
+2026-08-10 18:40:27,513 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User testuser@example.com is trying to register.
+2026-08-10 18:40:27,513 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: testuser@example.com
+2026-08-10 18:40:27,513 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.UserBL - Password must be 6-20 characters long, contain at least one uppercase letter, one lowercase letter, and one number
+2026-08-10 18:40:27,514 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User invalidEmail is trying to register.
+2026-08-10 18:40:27,514 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: invalidEmail
+2026-08-10 18:40:27,514 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.UserBL - Invalid email format
+2026-08-10 18:40:27,514 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User duplicate@example.com is trying to register.
+2026-08-10 18:40:27,514 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: duplicate@example.com
+2026-08-10 18:40:27,519 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Inserted user duplicate@example.com into the database.
+2026-08-10 18:40:27,519 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.UserDTO - User duplicate@example.com saved successfully.
+2026-08-10 18:40:27,519 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - User duplicate@example.com is trying to log in.
+2026-08-10 18:40:27,519 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User duplicate@example.com registered successfully.
+2026-08-10 18:40:27,519 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User duplicate@example.com is trying to register.
+2026-08-10 18:40:27,519 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User duplicate@example.com already exists.
+2026-08-10 18:40:27,519 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User new@user.com is trying to register.
+2026-08-10 18:40:27,519 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: new@user.com
+2026-08-10 18:40:27,524 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Inserted user new@user.com into the database.
+2026-08-10 18:40:27,524 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.UserDTO - User new@user.com saved successfully.
+2026-08-10 18:40:27,524 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - User new@user.com is trying to log in.
+2026-08-10 18:40:27,524 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User new@user.com registered successfully.
+2026-08-10 18:40:27,525 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User nouser@example.com is trying to log in.
+2026-08-10 18:40:27,525 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User nouser@example.com does not exist.
+2026-08-10 18:40:27,525 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user@example.com is trying to register.
+2026-08-10 18:40:27,525 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: user@example.com
+2026-08-10 18:40:27,529 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Inserted user user@example.com into the database.
+2026-08-10 18:40:27,529 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.UserDTO - User user@example.com saved successfully.
+2026-08-10 18:40:27,529 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - User user@example.com is trying to log in.
+2026-08-10 18:40:27,529 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user@example.com registered successfully.
+2026-08-10 18:40:27,530 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user@example.com is trying to log out.
+2026-08-10 18:40:27,530 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - User user@example.com is trying to log out.
+2026-08-10 18:40:27,530 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user@example.com logged out successfully.
+2026-08-10 18:40:27,530 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user@example.com is trying to log in.
+2026-08-10 18:40:27,530 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - User user@example.com is trying to log in.
+2026-08-10 18:40:27,530 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.UserBL - User user@example.com failed to log in. Incorrect password.
+2026-08-10 18:40:27,530 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User notfound@example.com is trying to log in.
+2026-08-10 18:40:27,530 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User notfound@example.com does not exist.
+2026-08-10 18:40:27,530 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User valid2@user.com is trying to register.
+2026-08-10 18:40:27,530 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: valid2@user.com
+2026-08-10 18:40:27,534 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Inserted user valid2@user.com into the database.
+2026-08-10 18:40:27,534 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.UserDTO - User valid2@user.com saved successfully.
+2026-08-10 18:40:27,534 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - User valid2@user.com is trying to log in.
+2026-08-10 18:40:27,534 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User valid2@user.com registered successfully.
+2026-08-10 18:40:27,534 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User valid2@user.com is trying to log out.
+2026-08-10 18:40:27,534 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - User valid2@user.com is trying to log out.
+2026-08-10 18:40:27,534 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User valid2@user.com logged out successfully.
+2026-08-10 18:40:27,534 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User valid2@user.com is trying to log in.
+2026-08-10 18:40:27,534 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - User valid2@user.com is trying to log in.
+2026-08-10 18:40:27,534 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - User valid2@user.com logged in successfully.
+2026-08-10 18:40:27,534 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user valid2@user.com is logged in.
+2026-08-10 18:40:27,534 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - User valid2@user.com is trying to log in.
+2026-08-10 18:40:27,535 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User valid2@user.com logged in successfully.
+2026-08-10 18:40:27,535 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user@pass.com is trying to register.
+2026-08-10 18:40:27,535 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: user@pass.com
+2026-08-10 18:40:27,539 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Inserted user user@pass.com into the database.
+2026-08-10 18:40:27,539 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.UserDTO - User user@pass.com saved successfully.
+2026-08-10 18:40:27,539 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - User user@pass.com is trying to log in.
+2026-08-10 18:40:27,539 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user@pass.com registered successfully.
+2026-08-10 18:40:27,539 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user@pass.com is trying to log in.
+2026-08-10 18:40:27,540 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - User user@pass.com is trying to log in.
+2026-08-10 18:40:27,540 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.UserBL - User user@pass.com failed to log in. Incorrect password.
+2026-08-10 18:40:27,540 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User not@loggedin.com is trying to log out.
+2026-08-10 18:40:27,540 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User not@loggedin.com does not exist.
+2026-08-10 18:40:27,540 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User  is trying to log out.
+2026-08-10 18:40:27,540 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User  does not exist.
+2026-08-10 18:40:27,540 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User testuser5@example.com is trying to register.
+2026-08-10 18:40:27,540 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: testuser5@example.com
+2026-08-10 18:40:27,544 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Inserted user testuser5@example.com into the database.
+2026-08-10 18:40:27,544 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.UserDTO - User testuser5@example.com saved successfully.
+2026-08-10 18:40:27,544 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - User testuser5@example.com is trying to log in.
+2026-08-10 18:40:27,544 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User testuser5@example.com registered successfully.
+2026-08-10 18:40:27,544 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser5@example.com is logged in.
+2026-08-10 18:40:27,544 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Creating board with ID 1 for user testuser5@example.com with name MyBoard5
+2026-08-10 18:40:27,548 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.BoardController - Transferred ownership of board with ID 1 to new owner testuser5@example.com in the database.
+2026-08-10 18:40:27,549 [1] ERROR IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Error inserting column into database: constraint failed
+UNIQUE constraint failed: Columns.boardId, Columns.ColumnName
+2026-08-10 18:40:27,550 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,550 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email testuser@example.com does not exist
+2026-08-10 18:40:27,550 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,550 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email testuser@example.com does not exist
+2026-08-10 18:40:27,550 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,550 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email testuser@example.com does not exist
+2026-08-10 18:40:27,550 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user nonexisting@example.com is logged in.
+2026-08-10 18:40:27,550 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email nonexisting@example.com does not exist
+2026-08-10 18:40:27,551 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User testuseyr@example.com is trying to register.
+2026-08-10 18:40:27,551 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: testuseyr@example.com
+2026-08-10 18:40:27,555 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Inserted user testuseyr@example.com into the database.
+2026-08-10 18:40:27,555 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.UserDTO - User testuseyr@example.com saved successfully.
+2026-08-10 18:40:27,555 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - User testuseyr@example.com is trying to log in.
+2026-08-10 18:40:27,555 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User testuseyr@example.com registered successfully.
+2026-08-10 18:40:27,555 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuseyr@example.com is logged in.
+2026-08-10 18:40:27,555 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Creating board with ID 1 for user testuseyr@example.com with name MyBooardd
+2026-08-10 18:40:27,559 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.BoardController - Transferred ownership of board with ID 1 to new owner testuseyr@example.com in the database.
+2026-08-10 18:40:27,561 [1] ERROR IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Error inserting column into database: constraint failed
+UNIQUE constraint failed: Columns.boardId, Columns.ColumnName
+2026-08-10 18:40:27,562 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - User testuseyr@example.com is trying to delete board MyBooardd
+2026-08-10 18:40:27,562 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuseyr@example.com is logged in.
+2026-08-10 18:40:27,562 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board MyBooardd does not exist for user testuseyr@example.com
+2026-08-10 18:40:27,562 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - User inValidEmail is trying to delete board MyBoard
+2026-08-10 18:40:27,562 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user inValidEmail is logged in.
+2026-08-10 18:40:27,562 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email inValidEmail does not exist
+2026-08-10 18:40:27,562 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - User testuser@example.com is trying to delete board NonExistingBoard
+2026-08-10 18:40:27,562 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,562 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email testuser@example.com does not exist
+2026-08-10 18:40:27,562 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - User testuser@example.com is trying to delete board 
+2026-08-10 18:40:27,562 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,562 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email testuser@example.com does not exist
+2026-08-10 18:40:27,563 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,563 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email testuser@example.com does not exist
+2026-08-10 18:40:27,563 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board ProjectX for user testuser@example.com.
+2026-08-10 18:40:27,563 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board ProjectX for user testuser@example.com
+2026-08-10 18:40:27,563 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,563 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email testuser@example.com does not exist
+2026-08-10 18:40:27,563 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Setting limit for column 1 on board ProjectX for user testuser@example.com to 5.
+2026-08-10 18:40:27,563 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board ProjectX for user testuser@example.com
+2026-08-10 18:40:27,563 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,563 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email testuser@example.com does not exist
+2026-08-10 18:40:27,563 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,563 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email testuser@example.com does not exist
+2026-08-10 18:40:27,563 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Setting limit for column -1 on board ProjectX for user testuser@example.com to 5.
+2026-08-10 18:40:27,563 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board ProjectX for user testuser@example.com
+2026-08-10 18:40:27,563 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,563 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email testuser@example.com does not exist
+2026-08-10 18:40:27,564 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,564 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email testuser@example.com does not exist
+2026-08-10 18:40:27,564 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Setting limit for column 1 on board ProjectX for user testuser@example.com to -3.
+2026-08-10 18:40:27,564 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board ProjectX for user testuser@example.com
+2026-08-10 18:40:27,564 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,564 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email testuser@example.com does not exist
+2026-08-10 18:40:27,564 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,564 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email testuser@example.com does not exist
+2026-08-10 18:40:27,564 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board ProjectX for user testuser@example.com.
+2026-08-10 18:40:27,564 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board ProjectX for user testuser@example.com
+2026-08-10 18:40:27,564 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,564 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email testuser@example.com does not exist
+2026-08-10 18:40:27,564 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board ProjectX for user testuser@example.com.
+2026-08-10 18:40:27,564 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board ProjectX for user testuser@example.com
+2026-08-10 18:40:27,564 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,564 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email testuser@example.com does not exist
+2026-08-10 18:40:27,564 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board ProjectX for user testuser@example.com.
+2026-08-10 18:40:27,564 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board ProjectX for user testuser@example.com
+2026-08-10 18:40:27,564 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,564 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email testuser@example.com does not exist
+2026-08-10 18:40:27,564 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Setting limit for column 0 on board ProjectX for user testuser@example.com to 2.
+2026-08-10 18:40:27,564 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board ProjectX for user testuser@example.com
+2026-08-10 18:40:27,564 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user testuser@example.com is logged in.
+2026-08-10 18:40:27,564 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email testuser@example.com does not exist
+2026-08-10 18:40:27,564 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Setting limit for column 0 on board ProjectX for user invalid-email to 5.
+2026-08-10 18:40:27,564 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board ProjectX for user invalid-email
+2026-08-10 18:40:27,564 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user invalid-email is logged in.
+2026-08-10 18:40:27,564 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email invalid-email does not exist
+2026-08-10 18:40:27,565 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user@example.com is trying to register.
+2026-08-10 18:40:27,565 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: user@example.com
+2026-08-10 18:40:27,566 [1] ERROR IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Error inserting user into database: constraint failed
+UNIQUE constraint failed: Users.email
+2026-08-10 18:40:27,566 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user@example.com is logged in.
+2026-08-10 18:40:27,566 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user@example.com does not exist
+2026-08-10 18:40:27,566 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Setting limit for column 1 on board MyBoard for user user@example.com to 10.
+2026-08-10 18:40:27,567 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board MyBoard for user user@example.com
+2026-08-10 18:40:27,567 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user@example.com is logged in.
+2026-08-10 18:40:27,567 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user@example.com does not exist
+2026-08-10 18:40:27,567 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board MyBoard for user user@example.com
+2026-08-10 18:40:27,567 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user@example.com is logged in.
+2026-08-10 18:40:27,567 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user@example.com does not exist
+2026-08-10 18:40:27,567 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board AnyBoard for user notfound@example.com
+2026-08-10 18:40:27,567 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user notfound@example.com is logged in.
+2026-08-10 18:40:27,567 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email notfound@example.com does not exist
+2026-08-10 18:40:27,568 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user@example.com is trying to register.
+2026-08-10 18:40:27,568 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: user@example.com
+2026-08-10 18:40:27,569 [1] ERROR IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Error inserting user into database: constraint failed
+UNIQUE constraint failed: Users.email
+2026-08-10 18:40:27,569 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board NotExistBoard for user user@example.com
+2026-08-10 18:40:27,569 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user@example.com is logged in.
+2026-08-10 18:40:27,569 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user@example.com does not exist
+2026-08-10 18:40:27,570 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user@example.com is trying to register.
+2026-08-10 18:40:27,570 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: user@example.com
+2026-08-10 18:40:27,571 [1] ERROR IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Error inserting user into database: constraint failed
+UNIQUE constraint failed: Users.email
+2026-08-10 18:40:27,571 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user@example.com is logged in.
+2026-08-10 18:40:27,571 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user@example.com does not exist
+2026-08-10 18:40:27,571 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board MyBoard for user user@example.com
+2026-08-10 18:40:27,571 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user@example.com is logged in.
+2026-08-10 18:40:27,571 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user@example.com does not exist
+2026-08-10 18:40:27,572 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user@example.com is trying to register.
+2026-08-10 18:40:27,572 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: user@example.com
+2026-08-10 18:40:27,573 [1] ERROR IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Error inserting user into database: constraint failed
+UNIQUE constraint failed: Users.email
+2026-08-10 18:40:27,574 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user@example.com is logged in.
+2026-08-10 18:40:27,574 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user@example.com does not exist
+2026-08-10 18:40:27,574 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board MyBoard13 for user user@example.com.
+2026-08-10 18:40:27,574 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board MyBoard13 for user user@example.com
+2026-08-10 18:40:27,574 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user@example.com is logged in.
+2026-08-10 18:40:27,574 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user@example.com does not exist
+2026-08-10 18:40:27,574 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Assigning task with ID 1 on board MyBoard13 from user@example.com to user@example.com.
+2026-08-10 18:40:27,574 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board MyBoard13 for user user@example.com
+2026-08-10 18:40:27,574 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user@example.com is logged in.
+2026-08-10 18:40:27,574 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user@example.com does not exist
+2026-08-10 18:40:27,574 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Advancing task with ID 1 for user user@example.com on board MyBoard13.
+2026-08-10 18:40:27,574 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board MyBoard13 for user user@example.com
+2026-08-10 18:40:27,574 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user@example.com is logged in.
+2026-08-10 18:40:27,574 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user@example.com does not exist
+2026-08-10 18:40:27,574 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Advancing task with ID 4 for user inVaild on board MyBoard.
+2026-08-10 18:40:27,574 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board MyBoard for user inVaild
+2026-08-10 18:40:27,574 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user inVaild is logged in.
+2026-08-10 18:40:27,574 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email inVaild does not exist
+2026-08-10 18:40:27,574 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user@example.com is trying to register.
+2026-08-10 18:40:27,575 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: user@example.com
+2026-08-10 18:40:27,576 [1] ERROR IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Error inserting user into database: constraint failed
+UNIQUE constraint failed: Users.email
+2026-08-10 18:40:27,576 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Advancing task with ID 3 for user user@example.com on board NotExistBoard.
+2026-08-10 18:40:27,576 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board NotExistBoard for user user@example.com
+2026-08-10 18:40:27,576 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user@example.com is logged in.
+2026-08-10 18:40:27,576 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user@example.com does not exist
+2026-08-10 18:40:27,576 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user@example.com is trying to register.
+2026-08-10 18:40:27,576 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: user@example.com
+2026-08-10 18:40:27,578 [1] ERROR IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Error inserting user into database: constraint failed
+UNIQUE constraint failed: Users.email
+2026-08-10 18:40:27,578 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user@example.com is logged in.
+2026-08-10 18:40:27,578 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user@example.com does not exist
+2026-08-10 18:40:27,578 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Advancing task with ID 999 for user user@example.com on board MyBoard.
+2026-08-10 18:40:27,578 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board MyBoard for user user@example.com
+2026-08-10 18:40:27,578 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user@example.com is logged in.
+2026-08-10 18:40:27,578 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user@example.com does not exist
+2026-08-10 18:40:27,578 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user@example.com is trying to register.
+2026-08-10 18:40:27,578 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: user@example.com
+2026-08-10 18:40:27,579 [1] ERROR IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Error inserting user into database: constraint failed
+UNIQUE constraint failed: Users.email
+2026-08-10 18:40:27,580 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user@example.com is logged in.
+2026-08-10 18:40:27,580 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user@example.com does not exist
+2026-08-10 18:40:27,580 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board MyBoard for user user@example.com.
+2026-08-10 18:40:27,580 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board MyBoard for user user@example.com
+2026-08-10 18:40:27,580 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user@example.com is logged in.
+2026-08-10 18:40:27,580 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user@example.com does not exist
+2026-08-10 18:40:27,580 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Advancing task with ID 1 for user user@example.com on board MyBoard.
+2026-08-10 18:40:27,580 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board MyBoard for user user@example.com
+2026-08-10 18:40:27,580 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user@example.com is logged in.
+2026-08-10 18:40:27,580 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user@example.com does not exist
+2026-08-10 18:40:27,580 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Advancing task with ID 1 for user user@example.com on board MyBoard.
+2026-08-10 18:40:27,580 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board MyBoard for user user@example.com
+2026-08-10 18:40:27,580 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user@example.com is logged in.
+2026-08-10 18:40:27,580 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user@example.com does not exist
+2026-08-10 18:40:27,580 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Advancing task with ID 1 for user user@example.com on board MyBoard.
+2026-08-10 18:40:27,580 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board MyBoard for user user@example.com
+2026-08-10 18:40:27,580 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user@example.com is logged in.
+2026-08-10 18:40:27,580 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user@example.com does not exist
+2026-08-10 18:40:27,580 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user1@example.com is trying to register.
+2026-08-10 18:40:27,580 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: user1@example.com
+2026-08-10 18:40:27,581 [1] ERROR IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Error inserting user into database: constraint failed
+UNIQUE constraint failed: Users.email
+2026-08-10 18:40:27,581 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,581 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user1@example.com does not exist
+2026-08-10 18:40:27,581 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board MyBoard for user user1@example.com.
+2026-08-10 18:40:27,581 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board MyBoard for user user1@example.com
+2026-08-10 18:40:27,581 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,581 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user1@example.com does not exist
+2026-08-10 18:40:27,581 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Advancing task with ID 0 for user user1@example.com on board MyBoard.
+2026-08-10 18:40:27,581 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board MyBoard for user user1@example.com
+2026-08-10 18:40:27,581 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,581 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user1@example.com does not exist
+2026-08-10 18:40:27,582 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user1@example.com is trying to register.
+2026-08-10 18:40:27,582 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: user1@example.com
+2026-08-10 18:40:27,583 [1] ERROR IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Error inserting user into database: constraint failed
+UNIQUE constraint failed: Users.email
+2026-08-10 18:40:27,583 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,583 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user1@example.com does not exist
+2026-08-10 18:40:27,583 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board MyBoard for user user1@example.com.
+2026-08-10 18:40:27,583 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board MyBoard for user user1@example.com
+2026-08-10 18:40:27,583 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,583 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user1@example.com does not exist
+2026-08-10 18:40:27,583 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Advancing task with ID 1 for user user1@example.com on board MyBoard.
+2026-08-10 18:40:27,583 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board MyBoard for user user1@example.com
+2026-08-10 18:40:27,583 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user1@example.com is logged in.
+2026-08-10 18:40:27,583 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user1@example.com does not exist
+2026-08-10 18:40:27,584 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user9@example.com is trying to register.
+2026-08-10 18:40:27,584 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: user9@example.com
+2026-08-10 18:40:27,587 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Inserted user user9@example.com into the database.
+2026-08-10 18:40:27,587 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.DTO.UserDTO - User user9@example.com saved successfully.
+2026-08-10 18:40:27,587 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - User user9@example.com is trying to log in.
+2026-08-10 18:40:27,587 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user9@example.com registered successfully.
+2026-08-10 18:40:27,587 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user9@example.com is logged in.
+2026-08-10 18:40:27,587 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Creating board with ID 1 for user user9@example.com with name MyBoard
+2026-08-10 18:40:27,591 [1] INFO IntroSE.Kanban.Backend.Data_accsses_layer.BoardController - Transferred ownership of board with ID 1 to new owner user9@example.com in the database.
+2026-08-10 18:40:27,592 [1] ERROR IntroSE.Kanban.Backend.Data_accsses_layer.ColumnController - Error inserting column into database: constraint failed
+UNIQUE constraint failed: Columns.boardId, Columns.ColumnName
+2026-08-10 18:40:27,592 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board MyBoard for user user9@example.com.
+2026-08-10 18:40:27,592 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board MyBoard for user user9@example.com
+2026-08-10 18:40:27,592 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user9@example.com is logged in.
+2026-08-10 18:40:27,592 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board MyBoard does not exist for user user9@example.com
+2026-08-10 18:40:27,592 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board MyBoard for user user9@example.com.
+2026-08-10 18:40:27,592 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board MyBoard for user user9@example.com
+2026-08-10 18:40:27,592 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user9@example.com is logged in.
+2026-08-10 18:40:27,592 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board MyBoard does not exist for user user9@example.com
+2026-08-10 18:40:27,592 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Assigning task with ID 1 on board MyBoard from user9@example.com to user9@example.com.
+2026-08-10 18:40:27,592 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board MyBoard for user user9@example.com
+2026-08-10 18:40:27,592 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user9@example.com is logged in.
+2026-08-10 18:40:27,592 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board MyBoard does not exist for user user9@example.com
+2026-08-10 18:40:27,592 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Assigning task with ID 2 on board MyBoard from user9@example.com to user9@example.com.
+2026-08-10 18:40:27,592 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board MyBoard for user user9@example.com
+2026-08-10 18:40:27,592 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user9@example.com is logged in.
+2026-08-10 18:40:27,592 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board MyBoard does not exist for user user9@example.com
+2026-08-10 18:40:27,592 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Advancing task with ID 1 for user user9@example.com on board MyBoard.
+2026-08-10 18:40:27,592 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board MyBoard for user user9@example.com
+2026-08-10 18:40:27,592 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user9@example.com is logged in.
+2026-08-10 18:40:27,592 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Board MyBoard does not exist for user user9@example.com
+2026-08-10 18:40:27,593 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Retrieving in-progress tasks for user user9@example.com
+2026-08-10 18:40:27,593 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user9@example.com is logged in.
+2026-08-10 18:40:27,593 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Found 0 in-progress tasks for user user9@example.com
+2026-08-10 18:40:27,595 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Retrieving in-progress tasks for user InVaild
+2026-08-10 18:40:27,595 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user InVaild is logged in.
+2026-08-10 18:40:27,595 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email InVaild does not exist
+2026-08-10 18:40:27,595 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserFacade - User user2@example.com is trying to register.
+2026-08-10 18:40:27,595 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.UserBL - Validating email: user2@example.com
+2026-08-10 18:40:27,597 [1] ERROR IntroSE.Kanban.Backend.Data_accsses_layer.UserController - Error inserting user into database: constraint failed
+UNIQUE constraint failed: Users.email
+2026-08-10 18:40:27,597 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user2@example.com is logged in.
+2026-08-10 18:40:27,597 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user2@example.com does not exist
+2026-08-10 18:40:27,597 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board EmptyBoard for user user2@example.com.
+2026-08-10 18:40:27,597 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board EmptyBoard for user user2@example.com
+2026-08-10 18:40:27,597 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user2@example.com is logged in.
+2026-08-10 18:40:27,597 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user2@example.com does not exist
+2026-08-10 18:40:27,597 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Adding task to board EmptyBoard for user user2@example.com.
+2026-08-10 18:40:27,597 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Getting board EmptyBoard for user user2@example.com
+2026-08-10 18:40:27,597 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user2@example.com is logged in.
+2026-08-10 18:40:27,597 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user2@example.com does not exist
+2026-08-10 18:40:27,597 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - Retrieving in-progress tasks for user user2@example.com
+2026-08-10 18:40:27,597 [1] INFO IntroSE.Kanban.Backend.BusinessLayer.AuthenticationFacade - Checking if user user2@example.com is logged in.
+2026-08-10 18:40:27,597 [1] ERROR IntroSE.Kanban.Backend.BusinessLayer.BoardFacade - The email user2@example.com does not exist

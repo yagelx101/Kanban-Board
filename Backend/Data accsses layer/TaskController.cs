@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Data.SQLite;
 using System.IO;
@@ -8,7 +8,6 @@ using System.Threading.Tasks;
 using IntroSE.Kanban.Backend.Data_accsses_layer.DTO;
 using log4net;
 using Microsoft.VisualBasic;
-using static System.Data.Entity.Infrastructure.Design.Executor;
 
 
 
@@ -26,8 +25,8 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
 
         public TaskController()
         {
-            string path = Path.GetFullPath(Path.Combine(Directory.GetCurrentDirectory(), "kanban.db"));
-            this._connectionString = $"Data Source={path}; Version=3;";
+            string path = DbPathResolver.Resolve();
+            this._connectionString = $"Data Source={path}; Version=3;FailIfMissing=True;";
             this._tableName = TaskTableName;
         }
 
@@ -64,6 +63,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
                 catch (Exception e)
                 {
                     Console.WriteLine(e);
+                    throw;
                 }
                 finally
                 {
@@ -112,6 +112,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
                 catch (Exception e)
                 {
                     log.Error(e);
+                    throw;
                 }
                 finally
                 {
@@ -147,6 +148,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
                 catch (SQLiteException e)
                 {
                     log.Error("Error deleting from database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -199,6 +201,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
                 catch (SQLiteException e)
                 {
                     log.Error("Error inserting task into database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -240,6 +243,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
                 catch (SQLiteException e)
                 {
                     log.Error("Error deleting task from database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -279,6 +283,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
                 catch (SQLiteException e)
                 {
                     log.Error("Error deleting task from database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -326,6 +331,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
                 catch (SQLiteException e)
                 {
                     log.Error("Error updating task in database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -374,6 +380,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
                 catch (SQLiteException e)
                 {
                     log.Error("Error updating task in database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -422,6 +429,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
                 catch (SQLiteException e)
                 {
                     log.Error("Error updating task in database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -467,6 +475,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
                 catch (SQLiteException e)
                 {
                     log.Error("Error updating task in database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -511,6 +520,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
                 catch (SQLiteException e)
                 {
                     log.Error("Error updating task in database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -543,3 +553,9 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
         }
     }
 }
+
+
+
+
+
+

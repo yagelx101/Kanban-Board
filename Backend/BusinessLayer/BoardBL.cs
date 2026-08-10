@@ -1,4 +1,4 @@
-﻿using IntroSE.Kanban.Backend.Data_accsses_layer;
+using IntroSE.Kanban.Backend.Data_accsses_layer;
 using IntroSE.Kanban.Backend.Data_accsses_layer.DTO;
 using IntroSE.Kanban.Backend.ServiceLayer;
 using log4net;
@@ -39,6 +39,25 @@ namespace IntroSE.Kanban.Backend.BusinessLayer
         private long taskID = 1;
         private AuthenticationFacade authFacade;
         private static readonly ILog log = LogManager.GetLogger(System.Reflection.MethodBase.GetCurrentMethod().DeclaringType);
+
+                public BoardBL(BoardDTO boardDTO, AuthenticationFacade authFacade)
+        {
+            this.BoardName = boardDTO.BoardName;
+            this.BoardOwner = boardDTO.BoardOwner;
+            this.BoardId = boardDTO.BoardId;
+            this.BoardDTO = boardDTO;
+            this.BoardMembers = new Dictionary<string, string>();
+            this.authFacade = authFacade;
+            
+            ColumnController columnController = new ColumnController();
+            List<ColumnDTO> columnDTOs = columnController.SelectByBoard(boardDTO.BoardId);
+            foreach(var c in columnDTOs) {
+                if (c.ColumnNum == 0) this.BackLogColumn = new ColumnBL(c, authFacade);
+                else if (c.ColumnNum == 1) this.InProgressColumn = new ColumnBL(c, authFacade);
+                else if (c.ColumnNum == 2) this.DoneColumn = new ColumnBL(c, authFacade);
+            }
+            finalIdTask();
+        }
 
         public BoardBL(string email, string boardName,int boardId, AuthenticationFacade authFacade)
         {
@@ -282,7 +301,7 @@ namespace IntroSE.Kanban.Backend.BusinessLayer
             {
                 TaskBL task = BackLogColumn.GetTask(TaskID);
 
-                InProgressColumn.AddTask(email, task.TaskID, Backlog + 1, task.Title, task.Description, task.DueDate);
+                InProgressColumn.AddAdvancedTask(task);
                 InProgressColumn.AssignTask(TaskID, email, email);
                 BackLogColumn.RemoveAdevancedTask(email, TaskID);
                 task.TaskDTO.ColumnNumber = InProgress;
@@ -292,10 +311,10 @@ namespace IntroSE.Kanban.Backend.BusinessLayer
             if (columnOrdinal == InProgress)
             {
                 TaskBL task = InProgressColumn.GetTask(TaskID);
-                TaskBL newTask = DoneColumn.AddTask(email, task.TaskID, InProgress + 1, task.Title, task.Description, task.DueDate);
+                DoneColumn.AddAdvancedTask(task);
                 DoneColumn.AssignTask(TaskID, email, email);
                 InProgressColumn.RemoveAdevancedTask(email, TaskID);
-                newTask.TaskDTO.ColumnNumber = Done;
+                task.TaskDTO.ColumnNumber = Done;
                 log.Info($"Task {TaskID} was advanced successfully");
                 return;
             }
@@ -534,3 +553,5 @@ namespace IntroSE.Kanban.Backend.BusinessLayer
 
     }
 }
+
+

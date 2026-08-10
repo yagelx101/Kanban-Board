@@ -1,22 +1,39 @@
-﻿using IntroSE.Kanban.Backend.ServiceLayer;
+using IntroSE.Kanban.Backend.ServiceLayer;
 using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-
+using IntroSE.Forum.Frontend;
 
 namespace Frontend.Model
 {
-    internal class TaskModel
+    internal class TaskModel : Notifiable
     {
-        public string Title { get; private set; }
+        private string _title;
+        public string Title 
+        { 
+            get => _title; 
+            set { _title = value; RaisePropertyChanged(nameof(Title)); }
+        }
 
-        public DateTime DueDate { get; private set; }
-        public DateTime CreationTime { get; private set; }
+        private DateTime _dueDate;
+        public DateTime DueDate 
+        { 
+            get => _dueDate; 
+            set { _dueDate = value; RaisePropertyChanged(nameof(DueDate)); }
+        }
 
-        public string Assignee { get; private set; }
+        private DateTime _creationTime;
+        public DateTime CreationTime 
+        { 
+            get => _creationTime; 
+            set { _creationTime = value; RaisePropertyChanged(nameof(CreationTime)); }
+        }
+
+        private string _assignee;
+        public string Assignee 
+        { 
+            get => _assignee; 
+            set { _assignee = value; RaisePropertyChanged(nameof(Assignee)); }
+        }
+
         internal TaskModel(TaskSL task) 
         { 
             Title = task.Title;
@@ -24,6 +41,5 @@ namespace Frontend.Model
             Assignee = task.Assignee;
             CreationTime = task.CreationTime;
         }
-        
     }
 }

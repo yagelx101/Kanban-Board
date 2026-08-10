@@ -1,0 +1,14 @@
+C:\Users\yagel\githubRepos\kanban-2025-12\Backend\bin\Debug\net6.0\log4net.config
+C:\Users\yagel\githubRepos\kanban-2025-12\Backend\bin\Debug\net6.0\IntroSE.Kanban.Backend.deps.json
+C:\Users\yagel\githubRepos\kanban-2025-12\Backend\bin\Debug\net6.0\IntroSE.Kanban.Backend.dll
+C:\Users\yagel\githubRepos\kanban-2025-12\Backend\bin\Debug\net6.0\IntroSE.Kanban.Backend.pdb
+C:\Users\yagel\githubRepos\kanban-2025-12\Backend\obj\Debug\net6.0\Backend.csproj.AssemblyReference.cache
+C:\Users\yagel\githubRepos\kanban-2025-12\Backend\obj\Debug\net6.0\Backend.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yagel\githubRepos\kanban-2025-12\Backend\obj\Debug\net6.0\Backend.AssemblyInfoInputs.cache
+C:\Users\yagel\githubRepos\kanban-2025-12\Backend\obj\Debug\net6.0\Backend.AssemblyInfo.cs
+C:\Users\yagel\githubRepos\kanban-2025-12\Backend\obj\Debug\net6.0\Backend.csproj.CoreCompileInputs.cache
+C:\Users\yagel\githubRepos\kanban-2025-12\Backend\obj\Debug\net6.0\Backend.sourcelink.json
+C:\Users\yagel\githubRepos\kanban-2025-12\Backend\obj\Debug\net6.0\IntroSE.Kanban.Backend.dll
+C:\Users\yagel\githubRepos\kanban-2025-12\Backend\obj\Debug\net6.0\refint\IntroSE.Kanban.Backend.dll
+C:\Users\yagel\githubRepos\kanban-2025-12\Backend\obj\Debug\net6.0\IntroSE.Kanban.Backend.pdb
+C:\Users\yagel\githubRepos\kanban-2025-12\Backend\obj\Debug\net6.0\ref\IntroSE.Kanban.Backend.dll

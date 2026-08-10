@@ -1,13 +1,24 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <OutputType>Exe</OutputType>
     <TargetFramework>net6.0</TargetFramework>
+    <OutputType>Exe</OutputType>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+	<SuppressTfmSupportBuildErrors>true</SuppressTfmSupportBuildErrors>
+	<IsTestProject>true</IsTestProject>
+  
   </PropertyGroup>
 	<ItemGroup>
 		<ProjectReference Include="..\Backend\Backend.csproj" />
 	</ItemGroup>
+	<ItemGroup>
+	  <PackageReference Include="log4net" Version="2.0.15" />
+	  <PackageReference Include="Newtonsoft.Json" Version="13.0.1" />
+	</ItemGroup>
 
 </Project>
+
+
+
+

@@ -1,4 +1,4 @@
-﻿using Frontend.Model;
+using Frontend.Model;
 using Frontend.Model.Controllers;
 using Frontend.ViewModel;
 using System.Windows;
@@ -37,8 +37,6 @@ namespace Frontend.View
 
                     clickedBoard.IsSelected = true;
                     userBoardVM.SelectedBoard = clickedBoard;
-
-                    DeleteButton.Visibility = Visibility.Visible;
                 }
             }
         }
@@ -51,11 +49,19 @@ namespace Frontend.View
             this.Close();
         }
 
-        private void Back_Click(object sender, RoutedEventArgs e)
+        private void Logout_Click(object sender, RoutedEventArgs e)
         {
-            mainWindow1 mainWindow = new mainWindow1();
-            mainWindow.Show();
-            this.Close();
+            try
+            {
+                ControllerFactory.Instance.UserController.Logout(user.Email);
+                mainWindow1 mainWindow = new mainWindow1();
+                mainWindow.Show();
+                this.Close();
+            }
+            catch (System.Exception ex)
+            {
+                MessageBox.Show(ex.Message, "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+            }
         }
 
         private void DeleteBoard_Click(object sender, RoutedEventArgs e)
@@ -63,8 +69,6 @@ namespace Frontend.View
             if (userBoardVM.SelectedBoard != null)
             {
                 userBoardVM.DeleteSelectedBoard(userBoardVM.SelectedBoard);
-
-                DeleteButton.Visibility = Visibility.Collapsed;
             }
         }
     }

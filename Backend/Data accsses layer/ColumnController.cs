@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Data.SQLite;
 using System.IO;
@@ -20,8 +20,8 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
         private static readonly ILog log = LogManager.GetLogger(System.Reflection.MethodBase.GetCurrentMethod().DeclaringType);
         public ColumnController()
         {
-            string path = Path.GetFullPath(Path.Combine(Directory.GetCurrentDirectory(), dbName));
-            this._connectionString = $"Data Source={path}; Version=3;";
+            string path = DbPathResolver.Resolve();
+            this._connectionString = $"Data Source={path}; Version=3;FailIfMissing=True;";
             this._tableName = MessageTableName;
         }
 
@@ -86,6 +86,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
                 catch (SQLiteException e)
                 {
                     log.Error("Error deleting from database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -128,6 +129,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
                 catch(SQLiteException e)
                 {
                     log.Error("Error inserting column into database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -168,6 +170,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
                 catch (SQLiteException e)
                 {
                     log.Error("Error deleting column from database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -214,6 +217,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
                 catch (SQLiteException e)
                 {
                     log.Error("Error updating column limit in database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -241,3 +245,9 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
     }
     
 }
+
+
+
+
+
+

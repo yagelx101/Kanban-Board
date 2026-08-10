@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "zCVsR139klE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\yagel\\githubRepos\\kanban-2025-12\\DBTest\\DBTest.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\yagel\\.nuget\\packages\\stub.system.data.sqlite.core.netstandard\\1.0.118\\stub.system.data.sqlite.core.netstandard.1.0.118.nupkg.sha512",
+    "C:\\Users\\yagel\\.nuget\\packages\\system.data.sqlite.core\\1.0.118\\system.data.sqlite.core.1.0.118.nupkg.sha512"
+  ],
+  "logs": []
+}

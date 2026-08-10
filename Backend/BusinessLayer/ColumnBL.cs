@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
@@ -147,6 +147,20 @@ namespace IntroSE.Kanban.Backend.BusinessLayer
         /// <param name="dueDate"></param>
         /// <returns></returns>
         /// <exception cref="ArgumentException"></exception>
+                public void AddAdvancedTask(TaskBL task)
+        {
+            if (tasks.Count >= Limit && Limit != Unlimited)
+            {
+                log.Error("Column limit reached");
+                throw new ArgumentException("Column limit reached");
+            }
+            if (tasks.ContainsKey(task.TaskID))
+            {
+                log.Error("Task with ID " + task.TaskID + " already exists in column " + ColumnName);
+                throw new ArgumentException("Task with ID " + task.TaskID + " already exists in column " + ColumnName);
+            }
+            tasks[task.TaskID] = task;
+        }
         public TaskBL AddTask(string email, long taskId, int columnOrdinal, string title, string description, DateTime dueDate)
         {
             TaskBL task = new TaskBL(taskId, columnOrdinal, title, description, dueDate, DateTime.Now, authFacade);
@@ -243,3 +257,4 @@ namespace IntroSE.Kanban.Backend.BusinessLayer
         }
     }
 }
+

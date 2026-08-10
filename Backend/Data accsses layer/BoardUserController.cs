@@ -1,4 +1,4 @@
-﻿using log4net;
+using log4net;
 using System;
 using System.Collections.Generic;
 using System.Data.SQLite;
@@ -19,8 +19,8 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer.DTO
         public BoardUserController()
 
         {
-            string path = Path.GetFullPath(Path.Combine(Directory.GetCurrentDirectory(), dbName));
-            this._connectionString = $"Data Source={path}; Version=3;";
+            string path = DbPathResolver.Resolve();
+            this._connectionString = $"Data Source={path}; Version=3;FailIfMissing=True;";
             this._tableName = MessageTableName;
         }
         /// <summary>
@@ -52,6 +52,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer.DTO
                 catch (SQLiteException e)
                 {
                     log.Error("Error updating while select boardUser in database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -89,6 +90,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer.DTO
                 catch (SQLiteException e)
                 {
                     log.Error("Error deleting from database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -128,6 +130,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer.DTO
                 catch (SQLiteException e)
                 {
                     log.Error("Error updating while insert boardUser in database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -170,6 +173,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer.DTO
                 catch (SQLiteException e)
                 {
                     log.Error("Error updating while deleted boardUser in database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -197,3 +201,9 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer.DTO
         }
     }
 }
+
+
+
+
+
+

@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Data.SQLite;
 using System.IO;
@@ -24,8 +24,8 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
         /// </summary>
         public UserController()
         {
-            string path = Path.GetFullPath(Path.Combine(Directory.GetCurrentDirectory(),dbName));
-            this._connectionString = $"Data Source={path}; Version=3;";
+            string path = DbPathResolver.Resolve();
+            this._connectionString = $"Data Source={path}; Version=3;FailIfMissing=True;";
             this._tableName = MessageTableName;
         }
         /// <summary>
@@ -53,6 +53,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
                 catch (SQLiteException e)
                 {
                     log.Error("Error deleting from database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -88,6 +89,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
                 catch (SQLiteException e)
                 {
                     log.Error("Error deleting from database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -127,6 +129,7 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
                 catch (SQLiteException e)
                 {
                     log.Error("Error inserting user into database: " + e.Message);
+                    throw;
                 }
                 finally
                 {
@@ -152,3 +155,9 @@ namespace IntroSE.Kanban.Backend.Data_accsses_layer
         }
     }
 }
+
+
+
+
+
+

@@ -1,4 +1,4 @@
-﻿using Frontend.Model;
+using Frontend.Model;
 using Frontend.ViewModel;
 using System;
 using System.Collections.Generic;
@@ -37,9 +37,9 @@ namespace Frontend.View
         }
 
 
-        private void CreateBoard_Click(object sender, RoutedEventArgs e)
+        private async void CreateBoard_Click(object sender, RoutedEventArgs e)
         {
-            BoardModel? ret = boardVM.CreateBoard();
+            BoardModel? ret = await Task.Run(() => boardVM.CreateBoard());
             if (ret != null)
             {
                 boardView BoardView = new boardView(ret, userModel);

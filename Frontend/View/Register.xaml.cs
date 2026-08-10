@@ -1,4 +1,4 @@
-﻿using Frontend.Model;
+using Frontend.Model;
 using Frontend.ViewModel;
 using System;
 using System.Collections.Generic;
@@ -31,9 +31,9 @@ namespace Frontend.View
             this.DataContext = UserVM;
         }
 
-        private void Register_Click(object sender, RoutedEventArgs e)
+        private async void Register_Click(object sender, RoutedEventArgs e)
         {
-            UserModel? ret = UserVM.Register();
+            UserModel? ret = await Task.Run(() => UserVM.Register());
             if (ret != null)
             {
                 UserBoards userBoards = new UserBoards(ret);

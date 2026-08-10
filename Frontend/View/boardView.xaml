@@ -1,4 +1,4 @@
-﻿<Window x:Class="Frontend.View.boardView"
+<Window x:Class="Frontend.View.boardView"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         Title="boardView" Height="600" Width="1000"
@@ -49,7 +49,7 @@
 
             <!-- Backlog -->
             <ScrollViewer Grid.Column="0" VerticalScrollBarVisibility="Auto">
-                <ItemsControl ItemsSource="{Binding AllBacklogTask}" Height="390">
+                <ItemsControl ItemsSource="{Binding AllBacklogTask}">
                     <ItemsControl.ItemTemplate>
                         <DataTemplate>
                             <Border Background="#FFF6F6F6" BorderBrush="Gray" BorderThickness="1" CornerRadius="8" Margin="10" Padding="8">
@@ -67,7 +67,7 @@
 
             <!-- In Progress -->
             <ScrollViewer Grid.Column="1" VerticalScrollBarVisibility="Auto">
-                <ItemsControl ItemsSource="{Binding AllInProgressTask}" Height="390">
+                <ItemsControl ItemsSource="{Binding AllInProgressTask}">
                     <ItemsControl.ItemTemplate>
                         <DataTemplate>
                             <Border Background="#FFEFFAFD" BorderBrush="DarkGray" BorderThickness="1" CornerRadius="8" Margin="10" Padding="8">
@@ -85,7 +85,7 @@
 
             <!-- Done -->
             <ScrollViewer Grid.Column="2" VerticalScrollBarVisibility="Auto">
-                <ItemsControl ItemsSource="{Binding AllDoneTask}" Height="390">
+                <ItemsControl ItemsSource="{Binding AllDoneTask}">
                     <ItemsControl.ItemTemplate>
                         <DataTemplate>
                             <Border Background="#FFE8F6E8" BorderBrush="DarkGray" BorderThickness="1" CornerRadius="8" Margin="10" Padding="8">

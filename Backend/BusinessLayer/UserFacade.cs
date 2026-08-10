@@ -1,4 +1,4 @@
-﻿ ﻿using System;
+ ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -33,7 +33,7 @@ namespace IntroSE.Kanban.Backend.BusinessLayer
             List<UserDTO> userDTOs = userController.SelectAll();
             foreach (UserDTO userDTO in userDTOs)
             {
-                UserBL userBL = new UserBL(userDTO.Email, userDTO.Password);
+                UserBL userBL = new UserBL(userDTO);
                 users.Add(userBL.Email, userBL);
                 
             }
